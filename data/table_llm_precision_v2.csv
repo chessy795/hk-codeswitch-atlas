@@ -1,0 +1,11 @@
+stratum_type,stratum,n,hy4flash_valid_pct,dsflash_valid_pct,haiku55_valid_pct,majority_valid_pct,majority_ci_low,majority_ci_high,unanimous_valid_pct,majority_exact_frame_pct
+overall,positive_294,294,98.64,98.98,99.66,99.32,97.55,99.81,98.30,94.90
+source,Alvanlii_ASR,147,97.96,97.96,99.32,98.64,95.18,99.63,97.28,94.56
+source,LIHKG_forum,147,99.32,100.00,100.00,100.00,97.45,100.00,99.32,95.24
+slot,classifier_noun,42,97.62,97.62,100.00,97.62,87.68,99.58,97.62,95.24
+slot,degree_adjective,42,100.00,100.00,100.00,100.00,91.62,100.00,100.00,100.00
+slot,discourse_tag,42,100.00,97.62,100.00,100.00,91.62,100.00,97.62,97.62
+slot,light_verb,42,100.00,100.00,100.00,100.00,91.62,100.00,100.00,100.00
+slot,verb_aspect,42,97.62,100.00,100.00,100.00,91.62,100.00,97.62,100.00
+slot,verb_delimitative,42,97.62,100.00,100.00,100.00,91.62,100.00,97.62,90.48
+slot,verb_object,42,97.62,97.62,97.62,97.62,87.68,99.58,97.62,80.95

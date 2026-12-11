@@ -1,0 +1,3270 @@
+{
+  "n_lexicon_rows": 1134,
+  "n_distinct_forms": 776,
+  "top_by_frame": {
+    "classifier_noun": [
+      {
+        "item": "post",
+        "forum_n": 10713,
+        "spoken_n": 591,
+        "forum_per10k": 2.037,
+        "spoken_per10k": 0.0611,
+        "log_odds": -3.506,
+        "top_boards": "時事台 / 吹水台 / 感情台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "game",
+        "forum_n": 2637,
+        "spoken_n": 1413,
+        "forum_per10k": 0.5014,
+        "spoken_per10k": 0.1461,
+        "log_odds": -1.233,
+        "top_boards": "遊戲台 / Board 9 / 動漫台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "app",
+        "forum_n": 957,
+        "spoken_n": 2319,
+        "forum_per10k": 0.182,
+        "spoken_per10k": 0.2398,
+        "log_odds": 0.276,
+        "top_boards": "時事台 / 手機台 / 體育台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "friend",
+        "forum_n": 494,
+        "spoken_n": 2205,
+        "forum_per10k": 0.0939,
+        "spoken_per10k": 0.228,
+        "log_odds": 0.886,
+        "top_boards": "感情台 / 時事台 / 吹水台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "link",
+        "forum_n": 999,
+        "spoken_n": 1290,
+        "forum_per10k": 0.19,
+        "spoken_per10k": 0.1334,
+        "log_odds": -0.354,
+        "top_boards": "時事台 / 體育台 / 站務台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "size",
+        "forum_n": 172,
+        "spoken_n": 1974,
+        "forum_per10k": 0.0327,
+        "spoken_per10k": 0.2041,
+        "log_odds": 1.828,
+        "top_boards": "潮流台 / 手機台 / 硬件台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "channel",
+        "forum_n": 337,
+        "spoken_n": 1432,
+        "forum_per10k": 0.0641,
+        "spoken_per10k": 0.1481,
+        "log_odds": 0.836,
+        "top_boards": "時事台 / 娛樂台 / 吹水台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "case",
+        "forum_n": 559,
+        "spoken_n": 1067,
+        "forum_per10k": 0.1063,
+        "spoken_per10k": 0.1103,
+        "log_odds": 0.037,
+        "top_boards": "時事台 / 感情台 / 硬件台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "video",
+        "forum_n": 20,
+        "spoken_n": 1394,
+        "forum_per10k": 0.0038,
+        "spoken_per10k": 0.1441,
+        "log_odds": 3.611,
+        "top_boards": "時事台 / 校園台 / 體育台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "point",
+        "forum_n": 472,
+        "spoken_n": 801,
+        "forum_per10k": 0.0897,
+        "spoken_per10k": 0.0828,
+        "log_odds": -0.081,
+        "top_boards": "時事台 / 校園台 / 吹水台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "show",
+        "forum_n": 140,
+        "spoken_n": 828,
+        "forum_per10k": 0.0266,
+        "spoken_per10k": 0.0856,
+        "log_odds": 1.165,
+        "top_boards": "娛樂台 / 影視台 / 音樂台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "list",
+        "forum_n": 698,
+        "spoken_n": 253,
+        "forum_per10k": 0.1327,
+        "spoken_per10k": 0.0262,
+        "log_odds": -1.623,
+        "top_boards": "硬件台 / 時事台 / 體育台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "project",
+        "forum_n": 167,
+        "spoken_n": 724,
+        "forum_per10k": 0.0318,
+        "spoken_per10k": 0.0749,
+        "log_odds": 0.855,
+        "top_boards": "上班台 / 時事台 / 校園台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "moment",
+        "forum_n": 113,
+        "spoken_n": 729,
+        "forum_per10k": 0.0215,
+        "spoken_per10k": 0.0754,
+        "log_odds": 1.251,
+        "top_boards": "時事台 / 感情台 / 體育台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "logo",
+        "forum_n": 165,
+        "spoken_n": 656,
+        "forum_per10k": 0.0314,
+        "spoken_per10k": 0.0678,
+        "log_odds": 0.769,
+        "top_boards": "時事台 / 潮流台 / 娛樂台",
+        "trend": "inconclusive"
+      }
+    ],
+    "verb_aspect": [
+      {
+        "item": "keep",
+        "forum_n": 2576,
+        "spoken_n": 4478,
+        "forum_per10k": 0.4898,
+        "spoken_per10k": 0.463,
+        "log_odds": -0.056,
+        "top_boards": "時事台 / 感情台 / 體育台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "book",
+        "forum_n": 76,
+        "spoken_n": 743,
+        "forum_per10k": 0.0145,
+        "spoken_per10k": 0.0768,
+        "log_odds": 1.665,
+        "top_boards": "旅遊台 / 吹水台 / 體育台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "miss",
+        "forum_n": 256,
+        "spoken_n": 532,
+        "forum_per10k": 0.0487,
+        "spoken_per10k": 0.055,
+        "log_odds": 0.121,
+        "top_boards": "體育台 / 影視台 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "hold",
+        "forum_n": 204,
+        "spoken_n": 564,
+        "forum_per10k": 0.0388,
+        "spoken_per10k": 0.0583,
+        "log_odds": 0.406,
+        "top_boards": "財經台 / 體育台 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "send",
+        "forum_n": 197,
+        "spoken_n": 506,
+        "forum_per10k": 0.0375,
+        "spoken_per10k": 0.0523,
+        "log_odds": 0.333,
+        "top_boards": "時事台 / 上班台 / 感情台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "block",
+        "forum_n": 541,
+        "spoken_n": 160,
+        "forum_per10k": 0.1029,
+        "spoken_per10k": 0.0165,
+        "log_odds": -1.825,
+        "top_boards": "時事台 / 感情台 / 體育台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "cut",
+        "forum_n": 292,
+        "spoken_n": 345,
+        "forum_per10k": 0.0555,
+        "spoken_per10k": 0.0357,
+        "log_odds": -0.443,
+        "top_boards": "時事台 / 影視台 / 動漫台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "check",
+        "forum_n": 235,
+        "spoken_n": 339,
+        "forum_per10k": 0.0447,
+        "spoken_per10k": 0.0351,
+        "log_odds": -0.243,
+        "top_boards": "時事台 / 硬件台 / 學術台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "set",
+        "forum_n": 199,
+        "spoken_n": 344,
+        "forum_per10k": 0.0378,
+        "spoken_per10k": 0.0356,
+        "log_odds": -0.063,
+        "top_boards": "財經台 / 時事台 / 遊戲台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "post",
+        "forum_n": 223,
+        "spoken_n": 175,
+        "forum_per10k": 0.0424,
+        "spoken_per10k": 0.0181,
+        "log_odds": -0.851,
+        "top_boards": "時事台 / 娛樂台 / 體育台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "skip",
+        "forum_n": 100,
+        "spoken_n": 195,
+        "forum_per10k": 0.019,
+        "spoken_per10k": 0.0202,
+        "log_odds": 0.056,
+        "top_boards": "體育台 / 遊戲台 / 感情台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "follow",
+        "forum_n": 95,
+        "spoken_n": 146,
+        "forum_per10k": 0.0181,
+        "spoken_per10k": 0.0151,
+        "log_odds": -0.181,
+        "top_boards": "娛樂台 / 感情台 / 吹水台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "show",
+        "forum_n": 72,
+        "spoken_n": 165,
+        "forum_per10k": 0.0137,
+        "spoken_per10k": 0.0171,
+        "log_odds": 0.216,
+        "top_boards": "時事台 / 影視台 / 學術台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "plan",
+        "forum_n": 129,
+        "spoken_n": 99,
+        "forum_per10k": 0.0245,
+        "spoken_per10k": 0.0102,
+        "log_odds": -0.873,
+        "top_boards": "旅遊台 / 感情台 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "ban",
+        "forum_n": 131,
+        "spoken_n": 83,
+        "forum_per10k": 0.0249,
+        "spoken_per10k": 0.0086,
+        "log_odds": -1.063,
+        "top_boards": "時事台 / 體育台 / 遊戲台",
+        "trend": "inconclusive"
+      }
+    ],
+    "verb_object": [
+      {
+        "item": "like",
+        "forum_n": 151,
+        "spoken_n": 1474,
+        "forum_per10k": 0.0287,
+        "spoken_per10k": 0.1524,
+        "log_odds": 1.666,
+        "top_boards": "時事台 / 影視台 / 政事台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "subscribe",
+        "forum_n": 13,
+        "spoken_n": 1112,
+        "forum_per10k": 0.0025,
+        "spoken_per10k": 0.115,
+        "log_odds": 3.802,
+        "top_boards": "時事台 / 財經台 / 體育台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "follow",
+        "forum_n": 170,
+        "spoken_n": 587,
+        "forum_per10k": 0.0323,
+        "spoken_per10k": 0.0607,
+        "log_odds": 0.628,
+        "top_boards": "娛樂台 / 吹水台 / 感情台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "share",
+        "forum_n": 61,
+        "spoken_n": 518,
+        "forum_per10k": 0.0116,
+        "spoken_per10k": 0.0536,
+        "log_odds": 1.523,
+        "top_boards": "時事台 / 吹水台 / 體育台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "post",
+        "forum_n": 478,
+        "spoken_n": 79,
+        "forum_per10k": 0.0909,
+        "spoken_per10k": 0.0082,
+        "log_odds": -2.404,
+        "top_boards": "時事台 / 感情台 / 體育台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "show",
+        "forum_n": 150,
+        "spoken_n": 186,
+        "forum_per10k": 0.0285,
+        "spoken_per10k": 0.0192,
+        "log_odds": -0.395,
+        "top_boards": "時事台 / 感情台 / 影視台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "block",
+        "forum_n": 302,
+        "spoken_n": 28,
+        "forum_per10k": 0.0574,
+        "spoken_per10k": 0.0029,
+        "log_odds": -2.971,
+        "top_boards": "感情台 / 時事台 / 體育台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "sell",
+        "forum_n": 125,
+        "spoken_n": 205,
+        "forum_per10k": 0.0238,
+        "spoken_per10k": 0.0212,
+        "log_odds": -0.116,
+        "top_boards": "時事台 / 創意台 / 財經台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "check",
+        "forum_n": 127,
+        "spoken_n": 178,
+        "forum_per10k": 0.0241,
+        "spoken_per10k": 0.0184,
+        "log_odds": -0.273,
+        "top_boards": "感情台 / 時事台 / 吹水台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "call",
+        "forum_n": 143,
+        "spoken_n": 139,
+        "forum_per10k": 0.0272,
+        "spoken_per10k": 0.0144,
+        "log_odds": -0.637,
+        "top_boards": "上班台 / 財經台 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "add",
+        "forum_n": 200,
+        "spoken_n": 32,
+        "forum_per10k": 0.038,
+        "spoken_per10k": 0.0033,
+        "log_odds": -2.429,
+        "top_boards": "Board 9 / 感情台 / 遊戲台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "book",
+        "forum_n": 15,
+        "spoken_n": 181,
+        "forum_per10k": 0.0029,
+        "spoken_per10k": 0.0187,
+        "log_odds": 1.851,
+        "top_boards": "吹水台 / 時事台 / 旅遊台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "ban",
+        "forum_n": 154,
+        "spoken_n": 30,
+        "forum_per10k": 0.0293,
+        "spoken_per10k": 0.0031,
+        "log_odds": -2.232,
+        "top_boards": "站務台 / Board 9 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "set",
+        "forum_n": 56,
+        "spoken_n": 121,
+        "forum_per10k": 0.0106,
+        "spoken_per10k": 0.0125,
+        "log_odds": 0.156,
+        "top_boards": "體育台 / 遊戲台 / 手機台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "cut",
+        "forum_n": 118,
+        "spoken_n": 57,
+        "forum_per10k": 0.0224,
+        "spoken_per10k": 0.0059,
+        "log_odds": -1.332,
+        "top_boards": "時事台 / 汽車台 / 吹水台",
+        "trend": "inconclusive"
+      }
+    ],
+    "verb_delimitative": [
+      {
+        "item": "check",
+        "forum_n": 310,
+        "spoken_n": 292,
+        "forum_per10k": 0.0589,
+        "spoken_per10k": 0.0302,
+        "log_odds": -0.669,
+        "top_boards": "時事台 / 吹水台 / 感情台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "google",
+        "forum_n": 369,
+        "spoken_n": 31,
+        "forum_per10k": 0.0702,
+        "spoken_per10k": 0.0032,
+        "log_odds": -3.071,
+        "top_boards": "時事台 / 硬件台 / 體育台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "share",
+        "forum_n": 229,
+        "spoken_n": 81,
+        "forum_per10k": 0.0435,
+        "spoken_per10k": 0.0084,
+        "log_odds": -1.645,
+        "top_boards": "時事台 / 吹水台 / 感情台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "search",
+        "forum_n": 155,
+        "spoken_n": 136,
+        "forum_per10k": 0.0295,
+        "spoken_per10k": 0.0141,
+        "log_odds": -0.74,
+        "top_boards": "時事台 / 旅遊台 / 娛樂台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "update",
+        "forum_n": 87,
+        "spoken_n": 151,
+        "forum_per10k": 0.0165,
+        "spoken_per10k": 0.0156,
+        "log_odds": -0.06,
+        "top_boards": "時事台 / 感情台 / 健康台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "post",
+        "forum_n": 87,
+        "spoken_n": 24,
+        "forum_per10k": 0.0165,
+        "spoken_per10k": 0.0025,
+        "log_odds": -1.882,
+        "top_boards": "時事台 / 感情台 / 音樂台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "show",
+        "forum_n": 28,
+        "spoken_n": 44,
+        "forum_per10k": 0.0053,
+        "spoken_per10k": 0.0045,
+        "log_odds": -0.164,
+        "top_boards": "時事台 / 影視台 / 娛樂台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "relax",
+        "forum_n": 18,
+        "spoken_n": 46,
+        "forum_per10k": 0.0034,
+        "spoken_per10k": 0.0048,
+        "log_odds": 0.312,
+        "top_boards": "感情台 / 時事台 / 旅遊台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "click",
+        "forum_n": 3,
+        "spoken_n": 56,
+        "forum_per10k": 0.0006,
+        "spoken_per10k": 0.0058,
+        "log_odds": 2.172,
+        "top_boards": "硬件台 / 影視台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "follow",
+        "forum_n": 28,
+        "spoken_n": 30,
+        "forum_per10k": 0.0053,
+        "spoken_per10k": 0.0031,
+        "log_odds": -0.541,
+        "top_boards": "時事台 / 音樂台 / 吹水台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "plan",
+        "forum_n": 27,
+        "spoken_n": 27,
+        "forum_per10k": 0.0051,
+        "spoken_per10k": 0.0028,
+        "log_odds": -0.609,
+        "top_boards": "旅遊台 / 時事台 / 感情台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "like",
+        "forum_n": 34,
+        "spoken_n": 13,
+        "forum_per10k": 0.0065,
+        "spoken_per10k": 0.0013,
+        "log_odds": -1.547,
+        "top_boards": "時事台 / 感情台 / 體育台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "sell",
+        "forum_n": 20,
+        "spoken_n": 25,
+        "forum_per10k": 0.0038,
+        "spoken_per10k": 0.0026,
+        "log_odds": -0.391,
+        "top_boards": "飲食台 / 時事台 / 感情台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "test",
+        "forum_n": 13,
+        "spoken_n": 26,
+        "forum_per10k": 0.0025,
+        "spoken_per10k": 0.0027,
+        "log_odds": 0.065,
+        "top_boards": "時事台 / 學術台 / 感情台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "comment",
+        "forum_n": 10,
+        "spoken_n": 24,
+        "forum_per10k": 0.0019,
+        "spoken_per10k": 0.0025,
+        "log_odds": 0.238,
+        "top_boards": "時事台 / 體育台 / 潮流台",
+        "trend": "insufficient support"
+      }
+    ],
+    "light_verb": [
+      {
+        "item": "show",
+        "forum_n": 168,
+        "spoken_n": 115,
+        "forum_per10k": 0.0319,
+        "spoken_per10k": 0.0119,
+        "log_odds": -0.987,
+        "top_boards": "時事台 / 吹水台 / 娛樂台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "research",
+        "forum_n": 108,
+        "spoken_n": 81,
+        "forum_per10k": 0.0205,
+        "spoken_per10k": 0.0084,
+        "log_odds": -0.895,
+        "top_boards": "時事台 / 校園台 / 上班台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "project",
+        "forum_n": 86,
+        "spoken_n": 40,
+        "forum_per10k": 0.0164,
+        "spoken_per10k": 0.0041,
+        "log_odds": -1.368,
+        "top_boards": "校園台 / 感情台 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "presentation",
+        "forum_n": 9,
+        "spoken_n": 47,
+        "forum_per10k": 0.0017,
+        "spoken_per10k": 0.0049,
+        "log_odds": 1.0,
+        "top_boards": "校園台 / 上班台 / 時事台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "test",
+        "forum_n": 45,
+        "spoken_n": 6,
+        "forum_per10k": 0.0086,
+        "spoken_per10k": 0.0006,
+        "log_odds": -2.555,
+        "top_boards": "時事台 / 感情台 / 上班台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "backup",
+        "forum_n": 40,
+        "spoken_n": 10,
+        "forum_per10k": 0.0076,
+        "spoken_per10k": 0.001,
+        "log_odds": -1.959,
+        "top_boards": "時事台 / 財經台 / 硬件台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "design",
+        "forum_n": 32,
+        "spoken_n": 17,
+        "forum_per10k": 0.0061,
+        "spoken_per10k": 0.0018,
+        "log_odds": -1.228,
+        "top_boards": "上班台 / 時事台 / 娛樂台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "training",
+        "forum_n": 8,
+        "spoken_n": 11,
+        "forum_per10k": 0.0015,
+        "spoken_per10k": 0.0011,
+        "log_odds": -0.307,
+        "top_boards": "上班台 / 吹水台 / 時事台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "review",
+        "forum_n": 7,
+        "spoken_n": 10,
+        "forum_per10k": 0.0013,
+        "spoken_per10k": 0.001,
+        "log_odds": -0.273,
+        "top_boards": "時事台 / 上班台 / Board 9",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "interview",
+        "forum_n": 9,
+        "spoken_n": 4,
+        "forum_per10k": 0.0017,
+        "spoken_per10k": 0.0004,
+        "log_odds": -1.356,
+        "top_boards": "上班台 / 校園台 / 吹水台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "exercise",
+        "forum_n": 10,
+        "spoken_n": 2,
+        "forum_per10k": 0.0019,
+        "spoken_per10k": 0.0002,
+        "log_odds": -2.044,
+        "top_boards": "校園台 / 健康台 / 時事台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "update",
+        "forum_n": 4,
+        "spoken_n": 7,
+        "forum_per10k": 0.0008,
+        "spoken_per10k": 0.0007,
+        "log_odds": -0.098,
+        "top_boards": "Board 9 / 講故台 / 學術台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "workshop",
+        "forum_n": 3,
+        "spoken_n": 5,
+        "forum_per10k": 0.0006,
+        "spoken_per10k": 0.0005,
+        "log_odds": -0.157,
+        "top_boards": "時事台 / 音樂台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "check",
+        "forum_n": 2,
+        "spoken_n": 0,
+        "forum_per10k": 0.0004,
+        "spoken_per10k": 0.0,
+        "log_odds": -2.219,
+        "top_boards": "時事台 / 體育台",
+        "trend": "insufficient support"
+      }
+    ],
+    "degree_adjective": [
+      {
+        "item": "sweet",
+        "forum_n": 412,
+        "spoken_n": 478,
+        "forum_per10k": 0.0783,
+        "spoken_per10k": 0.0494,
+        "log_odds": -0.461,
+        "top_boards": "影視台 / 感情台 / 講故台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "cute",
+        "forum_n": 329,
+        "spoken_n": 269,
+        "forum_per10k": 0.0626,
+        "spoken_per10k": 0.0278,
+        "log_odds": -0.81,
+        "top_boards": "影視台 / 音樂台 / 感情台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "sad",
+        "forum_n": 557,
+        "spoken_n": 20,
+        "forum_per10k": 0.1059,
+        "spoken_per10k": 0.0021,
+        "log_odds": -3.912,
+        "top_boards": "感情台 / 影視台 / 音樂台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "fit",
+        "forum_n": 304,
+        "spoken_n": 245,
+        "forum_per10k": 0.0578,
+        "spoken_per10k": 0.0253,
+        "log_odds": -0.825,
+        "top_boards": "體育台 / 潮流台 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "nice",
+        "forum_n": 211,
+        "spoken_n": 304,
+        "forum_per10k": 0.0401,
+        "spoken_per10k": 0.0314,
+        "log_odds": -0.245,
+        "top_boards": "時事台 / 旅遊台 / 感情台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "chill",
+        "forum_n": 50,
+        "spoken_n": 351,
+        "forum_per10k": 0.0095,
+        "spoken_per10k": 0.0363,
+        "log_odds": 1.331,
+        "top_boards": "旅遊台 / 感情台 / 飲食台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "cheap",
+        "forum_n": 208,
+        "spoken_n": 170,
+        "forum_per10k": 0.0396,
+        "spoken_per10k": 0.0176,
+        "log_odds": -0.81,
+        "top_boards": "感情台 / 時事台 / 娛樂台",
+        "trend": "descriptively stable"
+      },
+      {
+        "item": "sharp",
+        "forum_n": 73,
+        "spoken_n": 192,
+        "forum_per10k": 0.0139,
+        "spoken_per10k": 0.0199,
+        "log_odds": 0.354,
+        "top_boards": "體育台 / 攝影台 / 潮流台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "high",
+        "forum_n": 150,
+        "spoken_n": 84,
+        "forum_per10k": 0.0285,
+        "spoken_per10k": 0.0087,
+        "log_odds": -1.186,
+        "top_boards": "音樂台 / 財經台 / 時事台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "close",
+        "forum_n": 83,
+        "spoken_n": 144,
+        "forum_per10k": 0.0158,
+        "spoken_per10k": 0.0149,
+        "log_odds": -0.061,
+        "top_boards": "感情台 / 吹水台 / 影視台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "smooth",
+        "forum_n": 34,
+        "spoken_n": 171,
+        "forum_per10k": 0.0065,
+        "spoken_per10k": 0.0177,
+        "log_odds": 0.994,
+        "top_boards": "手機台 / 體育台 / 遊戲台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "perfect",
+        "forum_n": 14,
+        "spoken_n": 145,
+        "forum_per10k": 0.0027,
+        "spoken_per10k": 0.015,
+        "log_odds": 1.697,
+        "top_boards": "娛樂台 / 感情台 / 手機台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "casual",
+        "forum_n": 14,
+        "spoken_n": 139,
+        "forum_per10k": 0.0027,
+        "spoken_per10k": 0.0144,
+        "log_odds": 1.655,
+        "top_boards": "潮流台 / 時事台 / 上班台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "happy",
+        "forum_n": 71,
+        "spoken_n": 76,
+        "forum_per10k": 0.0135,
+        "spoken_per10k": 0.0079,
+        "log_odds": -0.542,
+        "top_boards": "時事台 / 創意台 / 吹水台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "fresh",
+        "forum_n": 16,
+        "spoken_n": 127,
+        "forum_per10k": 0.003,
+        "spoken_per10k": 0.0131,
+        "log_odds": 1.436,
+        "top_boards": "潮流台 / 體育台 / 時事台",
+        "trend": "insufficient support"
+      }
+    ],
+    "discourse_tag": [
+      {
+        "item": "ok",
+        "forum_n": 417,
+        "spoken_n": 14312,
+        "forum_per10k": 0.0793,
+        "spoken_per10k": 1.4798,
+        "log_odds": 2.926,
+        "top_boards": "時事台 / 體育台 / Board 9",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "btw",
+        "forum_n": 1160,
+        "spoken_n": 0,
+        "forum_per10k": 0.2206,
+        "spoken_per10k": 0.0,
+        "log_odds": -8.359,
+        "top_boards": "時事台 / 吹水台 / 遊戲台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "sorry",
+        "forum_n": 330,
+        "spoken_n": 737,
+        "forum_per10k": 0.0627,
+        "spoken_per10k": 0.0762,
+        "log_odds": 0.193,
+        "top_boards": "時事台 / 吹水台 / 遊戲台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "anyway",
+        "forum_n": 77,
+        "spoken_n": 163,
+        "forum_per10k": 0.0146,
+        "spoken_per10k": 0.0169,
+        "log_odds": 0.137,
+        "top_boards": "時事台 / 吹水台 / 影視台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "yeah",
+        "forum_n": 42,
+        "spoken_n": 180,
+        "forum_per10k": 0.008,
+        "spoken_per10k": 0.0186,
+        "log_odds": 0.837,
+        "top_boards": "時事台 / 體育台 / 音樂台",
+        "trend": "inconclusive"
+      },
+      {
+        "item": "come on",
+        "forum_n": 10,
+        "spoken_n": 119,
+        "forum_per10k": 0.0019,
+        "spoken_per10k": 0.0123,
+        "log_odds": 1.823,
+        "top_boards": "時事台 / 講故台 / 感情台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "by the way",
+        "forum_n": 28,
+        "spoken_n": 31,
+        "forum_per10k": 0.0053,
+        "spoken_per10k": 0.0032,
+        "log_odds": -0.509,
+        "top_boards": "時事台 / 講故台 / 財經台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "well",
+        "forum_n": 16,
+        "spoken_n": 19,
+        "forum_per10k": 0.003,
+        "spoken_per10k": 0.002,
+        "log_odds": -0.442,
+        "top_boards": "時事台 / 財經台 / 體育台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "you know",
+        "forum_n": 1,
+        "spoken_n": 31,
+        "forum_per10k": 0.0002,
+        "spoken_per10k": 0.0032,
+        "log_odds": 2.435,
+        "top_boards": "時事台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "okay",
+        "forum_n": 13,
+        "spoken_n": 14,
+        "forum_per10k": 0.0025,
+        "spoken_per10k": 0.0014,
+        "log_odds": -0.538,
+        "top_boards": "時事台 / 吹水台 / 體育台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "no way",
+        "forum_n": 4,
+        "spoken_n": 11,
+        "forum_per10k": 0.0008,
+        "spoken_per10k": 0.0011,
+        "log_odds": 0.329,
+        "top_boards": "時事台 / 旅遊台 / 感情台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "of course",
+        "forum_n": 2,
+        "spoken_n": 13,
+        "forum_per10k": 0.0004,
+        "spoken_per10k": 0.0013,
+        "log_odds": 1.077,
+        "top_boards": "上班台 / 財經台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "no problem",
+        "forum_n": 1,
+        "spoken_n": 9,
+        "forum_per10k": 0.0002,
+        "spoken_per10k": 0.0009,
+        "log_odds": 1.237,
+        "top_boards": "校園台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "honestly",
+        "forum_n": 1,
+        "spoken_n": 3,
+        "forum_per10k": 0.0002,
+        "spoken_per10k": 0.0003,
+        "log_odds": 0.238,
+        "top_boards": "體育台",
+        "trend": "insufficient support"
+      },
+      {
+        "item": "yep",
+        "forum_n": 1,
+        "spoken_n": 2,
+        "forum_per10k": 0.0002,
+        "spoken_per10k": 0.0002,
+        "log_odds": -0.098,
+        "top_boards": "上班台",
+        "trend": "insufficient support"
+      }
+    ]
+  },
+  "multi_frame_integration_ge3": [
+    {
+      "item": "show",
+      "n_frames": 5,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 140,
+          "spoken_n": 828
+        },
+        "light_verb": {
+          "forum_n": 168,
+          "spoken_n": 115
+        },
+        "verb_aspect": {
+          "forum_n": 72,
+          "spoken_n": 165
+        },
+        "verb_delimitative": {
+          "forum_n": 28,
+          "spoken_n": 44
+        },
+        "verb_object": {
+          "forum_n": 150,
+          "spoken_n": 186
+        }
+      },
+      "total_hits": 1896
+    },
+    {
+      "item": "update",
+      "n_frames": 5,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 48,
+          "spoken_n": 62
+        },
+        "light_verb": {
+          "forum_n": 4,
+          "spoken_n": 7
+        },
+        "verb_aspect": {
+          "forum_n": 82,
+          "spoken_n": 110
+        },
+        "verb_delimitative": {
+          "forum_n": 87,
+          "spoken_n": 151
+        },
+        "verb_object": {
+          "forum_n": 32,
+          "spoken_n": 66
+        }
+      },
+      "total_hits": 649
+    },
+    {
+      "item": "design",
+      "n_frames": 5,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 93,
+          "spoken_n": 273
+        },
+        "light_verb": {
+          "forum_n": 32,
+          "spoken_n": 17
+        },
+        "verb_aspect": {
+          "forum_n": 6,
+          "spoken_n": 11
+        },
+        "verb_delimitative": {
+          "forum_n": 3,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 9,
+          "spoken_n": 40
+        }
+      },
+      "total_hits": 484
+    },
+    {
+      "item": "test",
+      "n_frames": 5,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 90,
+          "spoken_n": 48
+        },
+        "light_verb": {
+          "forum_n": 45,
+          "spoken_n": 6
+        },
+        "verb_aspect": {
+          "forum_n": 25,
+          "spoken_n": 9
+        },
+        "verb_delimitative": {
+          "forum_n": 13,
+          "spoken_n": 26
+        },
+        "verb_object": {
+          "forum_n": 13,
+          "spoken_n": 11
+        }
+      },
+      "total_hits": 286
+    },
+    {
+      "item": "interview",
+      "n_frames": 5,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 78,
+          "spoken_n": 66
+        },
+        "light_verb": {
+          "forum_n": 9,
+          "spoken_n": 4
+        },
+        "verb_aspect": {
+          "forum_n": 8,
+          "spoken_n": 4
+        },
+        "verb_delimitative": {
+          "forum_n": 2,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 31,
+          "spoken_n": 30
+        }
+      },
+      "total_hits": 232
+    },
+    {
+      "item": "backup",
+      "n_frames": 5,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 37,
+          "spoken_n": 25
+        },
+        "light_verb": {
+          "forum_n": 40,
+          "spoken_n": 10
+        },
+        "verb_aspect": {
+          "forum_n": 42,
+          "spoken_n": 13
+        },
+        "verb_delimitative": {
+          "forum_n": 1,
+          "spoken_n": 3
+        },
+        "verb_object": {
+          "forum_n": 18,
+          "spoken_n": 17
+        }
+      },
+      "total_hits": 206
+    },
+    {
+      "item": "review",
+      "n_frames": 5,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 41,
+          "spoken_n": 59
+        },
+        "light_verb": {
+          "forum_n": 7,
+          "spoken_n": 10
+        },
+        "verb_aspect": {
+          "forum_n": 5,
+          "spoken_n": 34
+        },
+        "verb_delimitative": {
+          "forum_n": 4,
+          "spoken_n": 14
+        },
+        "verb_object": {
+          "forum_n": 4,
+          "spoken_n": 10
+        }
+      },
+      "total_hits": 188
+    },
+    {
+      "item": "post",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 10713,
+          "spoken_n": 591
+        },
+        "verb_aspect": {
+          "forum_n": 223,
+          "spoken_n": 175
+        },
+        "verb_delimitative": {
+          "forum_n": 87,
+          "spoken_n": 24
+        },
+        "verb_object": {
+          "forum_n": 478,
+          "spoken_n": 79
+        }
+      },
+      "total_hits": 12370
+    },
+    {
+      "item": "link",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 999,
+          "spoken_n": 1290
+        },
+        "verb_aspect": {
+          "forum_n": 14,
+          "spoken_n": 4
+        },
+        "verb_delimitative": {
+          "forum_n": 5,
+          "spoken_n": 4
+        },
+        "verb_object": {
+          "forum_n": 94,
+          "spoken_n": 69
+        }
+      },
+      "total_hits": 2479
+    },
+    {
+      "item": "check",
+      "n_frames": 4,
+      "frames": {
+        "light_verb": {
+          "forum_n": 2,
+          "spoken_n": 0
+        },
+        "verb_aspect": {
+          "forum_n": 235,
+          "spoken_n": 339
+        },
+        "verb_delimitative": {
+          "forum_n": 310,
+          "spoken_n": 292
+        },
+        "verb_object": {
+          "forum_n": 127,
+          "spoken_n": 178
+        }
+      },
+      "total_hits": 1483
+    },
+    {
+      "item": "share",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 36,
+          "spoken_n": 67
+        },
+        "verb_aspect": {
+          "forum_n": 44,
+          "spoken_n": 100
+        },
+        "verb_delimitative": {
+          "forum_n": 229,
+          "spoken_n": 81
+        },
+        "verb_object": {
+          "forum_n": 61,
+          "spoken_n": 518
+        }
+      },
+      "total_hits": 1136
+    },
+    {
+      "item": "book",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 7,
+          "spoken_n": 51
+        },
+        "verb_aspect": {
+          "forum_n": 76,
+          "spoken_n": 743
+        },
+        "verb_delimitative": {
+          "forum_n": 4,
+          "spoken_n": 19
+        },
+        "verb_object": {
+          "forum_n": 15,
+          "spoken_n": 181
+        }
+      },
+      "total_hits": 1096
+    },
+    {
+      "item": "comment",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 336,
+          "spoken_n": 370
+        },
+        "verb_aspect": {
+          "forum_n": 13,
+          "spoken_n": 5
+        },
+        "verb_delimitative": {
+          "forum_n": 10,
+          "spoken_n": 24
+        },
+        "verb_object": {
+          "forum_n": 16,
+          "spoken_n": 111
+        }
+      },
+      "total_hits": 885
+    },
+    {
+      "item": "plan",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 304,
+          "spoken_n": 182
+        },
+        "verb_aspect": {
+          "forum_n": 129,
+          "spoken_n": 99
+        },
+        "verb_delimitative": {
+          "forum_n": 27,
+          "spoken_n": 27
+        },
+        "verb_object": {
+          "forum_n": 14,
+          "spoken_n": 33
+        }
+      },
+      "total_hits": 815
+    },
+    {
+      "item": "search",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 10,
+          "spoken_n": 17
+        },
+        "verb_aspect": {
+          "forum_n": 86,
+          "spoken_n": 101
+        },
+        "verb_delimitative": {
+          "forum_n": 155,
+          "spoken_n": 136
+        },
+        "verb_object": {
+          "forum_n": 39,
+          "spoken_n": 72
+        }
+      },
+      "total_hits": 616
+    },
+    {
+      "item": "email",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 258,
+          "spoken_n": 191
+        },
+        "verb_aspect": {
+          "forum_n": 21,
+          "spoken_n": 22
+        },
+        "verb_delimitative": {
+          "forum_n": 4,
+          "spoken_n": 3
+        },
+        "verb_object": {
+          "forum_n": 68,
+          "spoken_n": 48
+        }
+      },
+      "total_hits": 615
+    },
+    {
+      "item": "report",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 94,
+          "spoken_n": 298
+        },
+        "verb_aspect": {
+          "forum_n": 30,
+          "spoken_n": 4
+        },
+        "verb_delimitative": {
+          "forum_n": 6,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 75,
+          "spoken_n": 19
+        }
+      },
+      "total_hits": 526
+    },
+    {
+      "item": "close",
+      "n_frames": 4,
+      "frames": {
+        "degree_adjective": {
+          "forum_n": 83,
+          "spoken_n": 144
+        },
+        "verb_aspect": {
+          "forum_n": 26,
+          "spoken_n": 61
+        },
+        "verb_delimitative": {
+          "forum_n": 1,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 8,
+          "spoken_n": 12
+        }
+      },
+      "total_hits": 335
+    },
+    {
+      "item": "order",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 45,
+          "spoken_n": 126
+        },
+        "verb_aspect": {
+          "forum_n": 9,
+          "spoken_n": 89
+        },
+        "verb_delimitative": {
+          "forum_n": 2,
+          "spoken_n": 3
+        },
+        "verb_object": {
+          "forum_n": 8,
+          "spoken_n": 31
+        }
+      },
+      "total_hits": 313
+    },
+    {
+      "item": "cover",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 35,
+          "spoken_n": 53
+        },
+        "verb_aspect": {
+          "forum_n": 26,
+          "spoken_n": 75
+        },
+        "verb_delimitative": {
+          "forum_n": 4,
+          "spoken_n": 18
+        },
+        "verb_object": {
+          "forum_n": 25,
+          "spoken_n": 72
+        }
+      },
+      "total_hits": 308
+    },
+    {
+      "item": "pass",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 62,
+          "spoken_n": 93
+        },
+        "verb_aspect": {
+          "forum_n": 42,
+          "spoken_n": 65
+        },
+        "verb_delimitative": {
+          "forum_n": 1,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 11,
+          "spoken_n": 12
+        }
+      },
+      "total_hits": 286
+    },
+    {
+      "item": "support",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 26,
+          "spoken_n": 51
+        },
+        "verb_aspect": {
+          "forum_n": 8,
+          "spoken_n": 23
+        },
+        "verb_delimitative": {
+          "forum_n": 8,
+          "spoken_n": 7
+        },
+        "verb_object": {
+          "forum_n": 46,
+          "spoken_n": 114
+        }
+      },
+      "total_hits": 283
+    },
+    {
+      "item": "mark",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 20,
+          "spoken_n": 22
+        },
+        "verb_aspect": {
+          "forum_n": 56,
+          "spoken_n": 114
+        },
+        "verb_delimitative": {
+          "forum_n": 3,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 23,
+          "spoken_n": 27
+        }
+      },
+      "total_hits": 265
+    },
+    {
+      "item": "screen",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 47,
+          "spoken_n": 182
+        },
+        "verb_aspect": {
+          "forum_n": 3,
+          "spoken_n": 5
+        },
+        "verb_delimitative": {
+          "forum_n": 0,
+          "spoken_n": 3
+        },
+        "verb_object": {
+          "forum_n": 0,
+          "spoken_n": 4
+        }
+      },
+      "total_hits": 244
+    },
+    {
+      "item": "upgrade",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 12,
+          "spoken_n": 29
+        },
+        "verb_aspect": {
+          "forum_n": 21,
+          "spoken_n": 124
+        },
+        "verb_delimitative": {
+          "forum_n": 14,
+          "spoken_n": 12
+        },
+        "verb_object": {
+          "forum_n": 4,
+          "spoken_n": 21
+        }
+      },
+      "total_hits": 237
+    },
+    {
+      "item": "tag",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 66,
+          "spoken_n": 76
+        },
+        "verb_aspect": {
+          "forum_n": 9,
+          "spoken_n": 13
+        },
+        "verb_delimitative": {
+          "forum_n": 2,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 40,
+          "spoken_n": 26
+        }
+      },
+      "total_hits": 232
+    },
+    {
+      "item": "filter",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 33,
+          "spoken_n": 134
+        },
+        "verb_aspect": {
+          "forum_n": 3,
+          "spoken_n": 24
+        },
+        "verb_delimitative": {
+          "forum_n": 1,
+          "spoken_n": 1
+        },
+        "verb_object": {
+          "forum_n": 4,
+          "spoken_n": 19
+        }
+      },
+      "total_hits": 219
+    },
+    {
+      "item": "schedule",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 29,
+          "spoken_n": 138
+        },
+        "verb_aspect": {
+          "forum_n": 0,
+          "spoken_n": 10
+        },
+        "verb_delimitative": {
+          "forum_n": 1,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 5,
+          "spoken_n": 12
+        }
+      },
+      "total_hits": 195
+    },
+    {
+      "item": "reply",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 138,
+          "spoken_n": 3
+        },
+        "verb_aspect": {
+          "forum_n": 10,
+          "spoken_n": 0
+        },
+        "verb_delimitative": {
+          "forum_n": 2,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 35,
+          "spoken_n": 6
+        }
+      },
+      "total_hits": 194
+    },
+    {
+      "item": "process",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 17,
+          "spoken_n": 145
+        },
+        "verb_aspect": {
+          "forum_n": 5,
+          "spoken_n": 9
+        },
+        "verb_delimitative": {
+          "forum_n": 0,
+          "spoken_n": 1
+        },
+        "verb_object": {
+          "forum_n": 0,
+          "spoken_n": 15
+        }
+      },
+      "total_hits": 192
+    },
+    {
+      "item": "lock",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 11,
+          "spoken_n": 20
+        },
+        "verb_aspect": {
+          "forum_n": 27,
+          "spoken_n": 69
+        },
+        "verb_delimitative": {
+          "forum_n": 0,
+          "spoken_n": 8
+        },
+        "verb_object": {
+          "forum_n": 9,
+          "spoken_n": 2
+        }
+      },
+      "total_hits": 146
+    },
+    {
+      "item": "copy",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 17,
+          "spoken_n": 32
+        },
+        "verb_aspect": {
+          "forum_n": 30,
+          "spoken_n": 31
+        },
+        "verb_delimitative": {
+          "forum_n": 2,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 17,
+          "spoken_n": 11
+        }
+      },
+      "total_hits": 140
+    },
+    {
+      "item": "match",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 11,
+          "spoken_n": 9
+        },
+        "verb_aspect": {
+          "forum_n": 13,
+          "spoken_n": 22
+        },
+        "verb_delimitative": {
+          "forum_n": 2,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 20,
+          "spoken_n": 31
+        }
+      },
+      "total_hits": 108
+    },
+    {
+      "item": "contact",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 25,
+          "spoken_n": 21
+        },
+        "verb_aspect": {
+          "forum_n": 6,
+          "spoken_n": 6
+        },
+        "verb_delimitative": {
+          "forum_n": 3,
+          "spoken_n": 2
+        },
+        "verb_object": {
+          "forum_n": 21,
+          "spoken_n": 12
+        }
+      },
+      "total_hits": 96
+    },
+    {
+      "item": "work",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 21,
+          "spoken_n": 19
+        },
+        "verb_aspect": {
+          "forum_n": 7,
+          "spoken_n": 26
+        },
+        "verb_delimitative": {
+          "forum_n": 1,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 4,
+          "spoken_n": 17
+        }
+      },
+      "total_hits": 95
+    },
+    {
+      "item": "train",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 8,
+          "spoken_n": 11
+        },
+        "verb_aspect": {
+          "forum_n": 19,
+          "spoken_n": 5
+        },
+        "verb_delimitative": {
+          "forum_n": 14,
+          "spoken_n": 4
+        },
+        "verb_object": {
+          "forum_n": 21,
+          "spoken_n": 12
+        }
+      },
+      "total_hits": 94
+    },
+    {
+      "item": "rate",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 49,
+          "spoken_n": 29
+        },
+        "verb_aspect": {
+          "forum_n": 3,
+          "spoken_n": 0
+        },
+        "verb_delimitative": {
+          "forum_n": 0,
+          "spoken_n": 1
+        },
+        "verb_object": {
+          "forum_n": 2,
+          "spoken_n": 1
+        }
+      },
+      "total_hits": 85
+    },
+    {
+      "item": "record",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 30,
+          "spoken_n": 44
+        },
+        "verb_aspect": {
+          "forum_n": 1,
+          "spoken_n": 2
+        },
+        "verb_delimitative": {
+          "forum_n": 0,
+          "spoken_n": 1
+        },
+        "verb_object": {
+          "forum_n": 4,
+          "spoken_n": 1
+        }
+      },
+      "total_hits": 83
+    },
+    {
+      "item": "text",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 6,
+          "spoken_n": 19
+        },
+        "verb_aspect": {
+          "forum_n": 6,
+          "spoken_n": 3
+        },
+        "verb_delimitative": {
+          "forum_n": 6,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 23,
+          "spoken_n": 20
+        }
+      },
+      "total_hits": 83
+    },
+    {
+      "item": "shop",
+      "n_frames": 4,
+      "frames": {
+        "classifier_noun": {
+          "forum_n": 28,
+          "spoken_n": 29
+        },
+        "verb_aspect": {
+          "forum_n": 2,
+          "spoken_n": 1
+        },
+        "verb_delimitative": {
+          "forum_n": 1,
+          "spoken_n": 0
+        },
+        "verb_object": {
+          "forum_n": 1,
+          "spoken_n": 8
+        }
+      },
+      "total_hits": 70
+    }
+  ],
+  "full_verbal_paradigm_ge3": [
+    {
+      "item": "show",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1896
+    },
+    {
+      "item": "check",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1483
+    },
+    {
+      "item": "update",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 649
+    },
+    {
+      "item": "design",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 484
+    },
+    {
+      "item": "test",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 286
+    },
+    {
+      "item": "interview",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 232
+    },
+    {
+      "item": "backup",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 206
+    },
+    {
+      "item": "review",
+      "verbal_frames": [
+        "light_verb",
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 188
+    },
+    {
+      "item": "post",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 12370
+    },
+    {
+      "item": "keep",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 7115
+    },
+    {
+      "item": "link",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 2479
+    },
+    {
+      "item": "like",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1825
+    },
+    {
+      "item": "subscribe",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1174
+    },
+    {
+      "item": "share",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1136
+    },
+    {
+      "item": "book",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1096
+    },
+    {
+      "item": "follow",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1056
+    },
+    {
+      "item": "block",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 1034
+    },
+    {
+      "item": "comment",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 885
+    },
+    {
+      "item": "send",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 866
+    },
+    {
+      "item": "cut",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 821
+    },
+    {
+      "item": "plan",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 815
+    },
+    {
+      "item": "hold",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 781
+    },
+    {
+      "item": "set",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 739
+    },
+    {
+      "item": "google",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 725
+    },
+    {
+      "item": "search",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 616
+    },
+    {
+      "item": "email",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 615
+    },
+    {
+      "item": "report",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 526
+    },
+    {
+      "item": "sell",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 492
+    },
+    {
+      "item": "call",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 429
+    },
+    {
+      "item": "ban",
+      "verbal_frames": [
+        "verb_aspect",
+        "verb_delimitative",
+        "verb_object"
+      ],
+      "total_hits": 400
+    }
+  ],
+  "spoken_skewed_top20": [
+    {
+      "item": "normal",
+      "slot": "degree_adjective",
+      "forum_n": 0,
+      "spoken_n": 104,
+      "forum_per10k": 0.0,
+      "spoken_per10k": 0.0108,
+      "log_odds": 4.733,
+      "ci95": [
+        4.39,
+        5.012
+      ],
+      "top_boards": ""
+    },
+    {
+      "item": "interesting",
+      "slot": "degree_adjective",
+      "forum_n": 0,
+      "spoken_n": 97,
+      "forum_per10k": 0.0,
+      "spoken_per10k": 0.01,
+      "log_odds": 4.664,
+      "ci95": [
+        4.431,
+        4.841
+      ],
+      "top_boards": ""
+    },
+    {
+      "item": "subscribe",
+      "slot": "verb_object",
+      "forum_n": 13,
+      "spoken_n": 1112,
+      "forum_per10k": 0.0025,
+      "spoken_per10k": 0.115,
+      "log_odds": 3.802,
+      "ci95": [
+        3.331,
+        4.553
+      ],
+      "top_boards": "時事台 / 財經台 / 體育台"
+    },
+    {
+      "item": "video",
+      "slot": "classifier_noun",
+      "forum_n": 20,
+      "spoken_n": 1394,
+      "forum_per10k": 0.0038,
+      "spoken_per10k": 0.1441,
+      "log_odds": 3.611,
+      "ci95": [
+        3.202,
+        4.162
+      ],
+      "top_boards": "時事台 / 校園台 / 體育台"
+    },
+    {
+      "item": "income",
+      "slot": "classifier_noun",
+      "forum_n": 1,
+      "spoken_n": 58,
+      "forum_per10k": 0.0002,
+      "spoken_per10k": 0.006,
+      "log_odds": 3.054,
+      "ci95": [
+        1.982,
+        4.432
+      ],
+      "top_boards": "財經台"
+    },
+    {
+      "item": "conference",
+      "slot": "classifier_noun",
+      "forum_n": 1,
+      "spoken_n": 55,
+      "forum_per10k": 0.0002,
+      "spoken_per10k": 0.0057,
+      "log_odds": 3.002,
+      "ci95": [
+        1.951,
+        4.355
+      ],
+      "top_boards": "飲食台"
+    },
+    {
+      "item": "stay",
+      "slot": "verb_aspect",
+      "forum_n": 1,
+      "spoken_n": 52,
+      "forum_per10k": 0.0002,
+      "spoken_per10k": 0.0054,
+      "log_odds": 2.946,
+      "ci95": [
+        1.932,
+        4.268
+      ],
+      "top_boards": "旅遊台"
+    },
+    {
+      "item": "ok",
+      "slot": "discourse_tag",
+      "forum_n": 417,
+      "spoken_n": 14312,
+      "forum_per10k": 0.0793,
+      "spoken_per10k": 1.4798,
+      "log_odds": 2.926,
+      "ci95": [
+        2.81,
+        3.041
+      ],
+      "top_boards": "時事台 / 體育台 / Board 9"
+    },
+    {
+      "item": "mask",
+      "slot": "classifier_noun",
+      "forum_n": 6,
+      "spoken_n": 202,
+      "forum_per10k": 0.0011,
+      "spoken_per10k": 0.0209,
+      "log_odds": 2.83,
+      "ci95": [
+        2.035,
+        4.366
+      ],
+      "top_boards": "潮流台 / 吹水台 / 手機台"
+    },
+    {
+      "item": "menu",
+      "slot": "classifier_noun",
+      "forum_n": 33,
+      "spoken_n": 777,
+      "forum_per10k": 0.0063,
+      "spoken_per10k": 0.0803,
+      "log_odds": 2.535,
+      "ci95": [
+        2.187,
+        3.007
+      ],
+      "top_boards": "飲食台 / 旅遊台 / 吹水台"
+    },
+    {
+      "item": "popular",
+      "slot": "degree_adjective",
+      "forum_n": 2,
+      "spoken_n": 56,
+      "forum_per10k": 0.0004,
+      "spoken_per10k": 0.0058,
+      "log_odds": 2.509,
+      "ci95": [
+        1.63,
+        4.228
+      ],
+      "top_boards": "時事台 / 學術台"
+    },
+    {
+      "item": "quality",
+      "slot": "classifier_noun",
+      "forum_n": 8,
+      "spoken_n": 171,
+      "forum_per10k": 0.0015,
+      "spoken_per10k": 0.0177,
+      "log_odds": 2.395,
+      "ci95": [
+        1.842,
+        3.259
+      ],
+      "top_boards": "時事台 / 感情台 / 手機台"
+    },
+    {
+      "item": "supply",
+      "slot": "classifier_noun",
+      "forum_n": 3,
+      "spoken_n": 70,
+      "forum_per10k": 0.0006,
+      "spoken_per10k": 0.0072,
+      "log_odds": 2.394,
+      "ci95": [
+        1.557,
+        4.363
+      ],
+      "top_boards": "時事台 / 影視台 / 財經台"
+    },
+    {
+      "item": "check in",
+      "slot": "verb_aspect",
+      "forum_n": 3,
+      "spoken_n": 68,
+      "forum_per10k": 0.0006,
+      "spoken_per10k": 0.007,
+      "log_odds": 2.365,
+      "ci95": [
+        1.379,
+        4.416
+      ],
+      "top_boards": "時事台 / 旅遊台"
+    },
+    {
+      "item": "enjoy",
+      "slot": "verb_object",
+      "forum_n": 7,
+      "spoken_n": 145,
+      "forum_per10k": 0.0013,
+      "spoken_per10k": 0.015,
+      "log_odds": 2.356,
+      "ci95": [
+        1.717,
+        3.436
+      ],
+      "top_boards": "感情台 / 時事台 / Board 9"
+    },
+    {
+      "item": "demand",
+      "slot": "classifier_noun",
+      "forum_n": 5,
+      "spoken_n": 104,
+      "forum_per10k": 0.001,
+      "spoken_per10k": 0.0108,
+      "log_odds": 2.335,
+      "ci95": [
+        1.631,
+        3.647
+      ],
+      "top_boards": "手機台 / 娛樂台 / 影視台"
+    },
+    {
+      "item": "camera",
+      "slot": "classifier_noun",
+      "forum_n": 7,
+      "spoken_n": 135,
+      "forum_per10k": 0.0013,
+      "spoken_per10k": 0.014,
+      "log_odds": 2.285,
+      "ci95": [
+        1.664,
+        3.254
+      ],
+      "top_boards": "手機台 / 玩具台"
+    },
+    {
+      "item": "balance",
+      "slot": "classifier_noun",
+      "forum_n": 5,
+      "spoken_n": 98,
+      "forum_per10k": 0.001,
+      "spoken_per10k": 0.0101,
+      "log_odds": 2.276,
+      "ci95": [
+        1.585,
+        3.51
+      ],
+      "top_boards": "吹水台 / 遊戲台 / 手機台"
+    },
+    {
+      "item": "classic",
+      "slot": "degree_adjective",
+      "forum_n": 7,
+      "spoken_n": 131,
+      "forum_per10k": 0.0013,
+      "spoken_per10k": 0.0135,
+      "log_odds": 2.255,
+      "ci95": [
+        1.581,
+        3.464
+      ],
+      "top_boards": "潮流台 / 時事台 / 音樂台"
+    },
+    {
+      "item": "power",
+      "slot": "classifier_noun",
+      "forum_n": 5,
+      "spoken_n": 94,
+      "forum_per10k": 0.001,
+      "spoken_per10k": 0.0097,
+      "log_odds": 2.235,
+      "ci95": [
+        1.578,
+        3.517
+      ],
+      "top_boards": "手機台 / 遊戲台 / 時事台"
+    }
+  ],
+  "forum_skewed_top20": [
+    {
+      "item": "btw",
+      "slot": "discourse_tag",
+      "forum_n": 1160,
+      "spoken_n": 0,
+      "forum_per10k": 0.2206,
+      "spoken_per10k": 0.0,
+      "log_odds": -8.359,
+      "ci95": [
+        -8.439,
+        -8.278
+      ],
+      "top_boards": "時事台 / 吹水台 / 遊戲台"
+    },
+    {
+      "item": "reply",
+      "slot": "classifier_noun",
+      "forum_n": 138,
+      "spoken_n": 3,
+      "forum_per10k": 0.0262,
+      "spoken_per10k": 0.0003,
+      "log_odds": -4.287,
+      "ci95": [
+        -6.229,
+        -3.523
+      ],
+      "top_boards": "時事台 / 體育台 / 感情台"
+    },
+    {
+      "item": "sad",
+      "slot": "degree_adjective",
+      "forum_n": 557,
+      "spoken_n": 20,
+      "forum_per10k": 0.1059,
+      "spoken_per10k": 0.0021,
+      "log_odds": -3.912,
+      "ci95": [
+        -4.587,
+        -3.44
+      ],
+      "top_boards": "感情台 / 影視台 / 音樂台"
+    },
+    {
+      "item": "load",
+      "slot": "verb_aspect",
+      "forum_n": 48,
+      "spoken_n": 2,
+      "forum_per10k": 0.0091,
+      "spoken_per10k": 0.0002,
+      "log_odds": -3.574,
+      "ci95": [
+        -5.32,
+        -2.655
+      ],
+      "top_boards": "吹水台 / 手機台 / 體育台"
+    },
+    {
+      "item": "post",
+      "slot": "classifier_noun",
+      "forum_n": 10713,
+      "spoken_n": 591,
+      "forum_per10k": 2.037,
+      "spoken_per10k": 0.0611,
+      "log_odds": -3.506,
+      "ci95": [
+        -3.649,
+        -3.376
+      ],
+      "top_boards": "時事台 / 吹水台 / 感情台"
+    },
+    {
+      "item": "pool",
+      "slot": "classifier_noun",
+      "forum_n": 479,
+      "spoken_n": 39,
+      "forum_per10k": 0.0911,
+      "spoken_per10k": 0.004,
+      "log_odds": -3.106,
+      "ci95": [
+        -3.616,
+        -2.648
+      ],
+      "top_boards": "Board 9 / 遊戲台 / 時事台"
+    },
+    {
+      "item": "google",
+      "slot": "verb_delimitative",
+      "forum_n": 369,
+      "spoken_n": 31,
+      "forum_per10k": 0.0702,
+      "spoken_per10k": 0.0032,
+      "log_odds": -3.071,
+      "ci95": [
+        -3.494,
+        -2.737
+      ],
+      "top_boards": "時事台 / 硬件台 / 體育台"
+    },
+    {
+      "item": "field",
+      "slot": "classifier_noun",
+      "forum_n": 61,
+      "spoken_n": 5,
+      "forum_per10k": 0.0116,
+      "spoken_per10k": 0.0005,
+      "log_odds": -3.023,
+      "ci95": [
+        -4.287,
+        -2.268
+      ],
+      "top_boards": "上班台 / 吹水台 / 學術台"
+    },
+    {
+      "item": "block",
+      "slot": "verb_object",
+      "forum_n": 302,
+      "spoken_n": 28,
+      "forum_per10k": 0.0574,
+      "spoken_per10k": 0.0029,
+      "log_odds": -2.971,
+      "ci95": [
+        -3.543,
+        -2.51
+      ],
+      "top_boards": "感情台 / 時事台 / 體育台"
+    },
+    {
+      "item": "ad",
+      "slot": "classifier_noun",
+      "forum_n": 105,
+      "spoken_n": 11,
+      "forum_per10k": 0.02,
+      "spoken_per10k": 0.0011,
+      "log_odds": -2.826,
+      "ci95": [
+        -3.682,
+        -2.153
+      ],
+      "top_boards": "遊戲台 / 上班台 / 影視台"
+    },
+    {
+      "item": "bug",
+      "slot": "classifier_noun",
+      "forum_n": 174,
+      "spoken_n": 24,
+      "forum_per10k": 0.0331,
+      "spoken_per10k": 0.0025,
+      "log_odds": -2.572,
+      "ci95": [
+        -3.136,
+        -2.108
+      ],
+      "top_boards": "Board 9 / 遊戲台 / 影視台"
+    },
+    {
+      "item": "admin",
+      "slot": "classifier_noun",
+      "forum_n": 148,
+      "spoken_n": 21,
+      "forum_per10k": 0.0281,
+      "spoken_per10k": 0.0022,
+      "log_odds": -2.542,
+      "ci95": [
+        -3.281,
+        -1.774
+      ],
+      "top_boards": "娛樂台 / 時事台 / 遊戲台"
+    },
+    {
+      "item": "loop",
+      "slot": "verb_aspect",
+      "forum_n": 162,
+      "spoken_n": 25,
+      "forum_per10k": 0.0308,
+      "spoken_per10k": 0.0026,
+      "log_odds": -2.461,
+      "ci95": [
+        -3.01,
+        -2.028
+      ],
+      "top_boards": "音樂台 / 影視台 / 時事台"
+    },
+    {
+      "item": "kick",
+      "slot": "verb_aspect",
+      "forum_n": 47,
+      "spoken_n": 7,
+      "forum_per10k": 0.0089,
+      "spoken_per10k": 0.0007,
+      "log_odds": -2.455,
+      "ci95": [
+        -3.428,
+        -1.79
+      ],
+      "top_boards": "手機台 / 時事台 / 遊戲台"
+    },
+    {
+      "item": "add",
+      "slot": "verb_object",
+      "forum_n": 200,
+      "spoken_n": 32,
+      "forum_per10k": 0.038,
+      "spoken_per10k": 0.0033,
+      "log_odds": -2.429,
+      "ci95": [
+        -2.894,
+        -2.025
+      ],
+      "top_boards": "Board 9 / 感情台 / 遊戲台"
+    },
+    {
+      "item": "post",
+      "slot": "verb_object",
+      "forum_n": 478,
+      "spoken_n": 79,
+      "forum_per10k": 0.0909,
+      "spoken_per10k": 0.0082,
+      "log_odds": -2.404,
+      "ci95": [
+        -2.679,
+        -2.163
+      ],
+      "top_boards": "時事台 / 感情台 / 體育台"
+    },
+    {
+      "item": "google",
+      "slot": "verb_aspect",
+      "forum_n": 151,
+      "spoken_n": 28,
+      "forum_per10k": 0.0287,
+      "spoken_per10k": 0.0029,
+      "log_odds": -2.28,
+      "ci95": [
+        -2.83,
+        -1.83
+      ],
+      "top_boards": "時事台 / 硬件台 / 體育台"
+    },
+    {
+      "item": "reject",
+      "slot": "verb_object",
+      "forum_n": 49,
+      "spoken_n": 9,
+      "forum_per10k": 0.0093,
+      "spoken_per10k": 0.0009,
+      "log_odds": -2.26,
+      "ci95": [
+        -3.145,
+        -1.598
+      ],
+      "top_boards": "上班台 / 感情台 / 校園台"
+    },
+    {
+      "item": "code",
+      "slot": "classifier_noun",
+      "forum_n": 407,
+      "spoken_n": 78,
+      "forum_per10k": 0.0774,
+      "spoken_per10k": 0.0081,
+      "log_odds": -2.256,
+      "ci95": [
+        -3.092,
+        -1.279
+      ],
+      "top_boards": "飲食台 / 遊戲台 / 娛樂台"
+    },
+    {
+      "item": "ban",
+      "slot": "verb_object",
+      "forum_n": 154,
+      "spoken_n": 30,
+      "forum_per10k": 0.0293,
+      "spoken_per10k": 0.0031,
+      "log_odds": -2.232,
+      "ci95": [
+        -3.257,
+        -0.904
+      ],
+      "top_boards": "站務台 / Board 9 / 時事台"
+    }
+  ],
+  "event_shocks_top25": [
+    {
+      "item": "method",
+      "slot": "classifier_noun",
+      "peak_year": 2021,
+      "peak_n": 21,
+      "peak_per10k": 0.021,
+      "other_interior_median_per10k": 0.0004,
+      "spike_ratio": 59.88,
+      "top_boards": "軟件台 / 上班台 / 時事台"
+    },
+    {
+      "item": "bill",
+      "slot": "classifier_noun",
+      "peak_year": 2019,
+      "peak_n": 28,
+      "peak_per10k": 0.0196,
+      "other_interior_median_per10k": 0.001,
+      "spike_ratio": 19.64,
+      "top_boards": "時事台 / 吹水台 / 政事台"
+    },
+    {
+      "item": "panel",
+      "slot": "classifier_noun",
+      "peak_year": 2019,
+      "peak_n": 27,
+      "peak_per10k": 0.0189,
+      "other_interior_median_per10k": 0.0011,
+      "spike_ratio": 17.12,
+      "top_boards": "時事台 / 硬件台 / 上班台"
+    },
+    {
+      "item": "gear",
+      "slot": "classifier_noun",
+      "peak_year": 2019,
+      "peak_n": 25,
+      "peak_per10k": 0.0175,
+      "other_interior_median_per10k": 0.0022,
+      "spike_ratio": 8.06,
+      "top_boards": "時事台 / 吹水台 / 旅遊台"
+    },
+    {
+      "item": "ban",
+      "slot": "verb_object",
+      "peak_year": 2019,
+      "peak_n": 107,
+      "peak_per10k": 0.0749,
+      "other_interior_median_per10k": 0.0099,
+      "spike_ratio": 7.59,
+      "top_boards": "站務台 / Board 9 / 時事台"
+    },
+    {
+      "item": "hall",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 31,
+      "peak_per10k": 0.0375,
+      "other_interior_median_per10k": 0.005,
+      "spike_ratio": 7.56,
+      "top_boards": "校園台 / 吹水台 / 時事台"
+    },
+    {
+      "item": "code",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 238,
+      "peak_per10k": 0.2879,
+      "other_interior_median_per10k": 0.0421,
+      "spike_ratio": 6.84,
+      "top_boards": "飲食台 / 遊戲台 / 娛樂台"
+    },
+    {
+      "item": "network",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 22,
+      "peak_per10k": 0.0266,
+      "other_interior_median_per10k": 0.0041,
+      "spike_ratio": 6.5,
+      "top_boards": "學術台 / 時事台 / 手機台"
+    },
+    {
+      "item": "gym",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 35,
+      "peak_per10k": 0.0423,
+      "other_interior_median_per10k": 0.0073,
+      "spike_ratio": 5.84,
+      "top_boards": "Board 9 / 健康台 / 時事台"
+    },
+    {
+      "item": "player",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 21,
+      "peak_per10k": 0.0254,
+      "other_interior_median_per10k": 0.0061,
+      "spike_ratio": 4.18,
+      "top_boards": "感情台 / 硬件台 / 時事台"
+    },
+    {
+      "item": "deal",
+      "slot": "classifier_noun",
+      "peak_year": 2019,
+      "peak_n": 28,
+      "peak_per10k": 0.0196,
+      "other_interior_median_per10k": 0.0048,
+      "spike_ratio": 4.12,
+      "top_boards": "時事台 / 體育台 / 政事台"
+    },
+    {
+      "item": "add",
+      "slot": "verb_object",
+      "peak_year": 2017,
+      "peak_n": 83,
+      "peak_per10k": 0.1004,
+      "other_interior_median_per10k": 0.0246,
+      "spike_ratio": 4.08,
+      "top_boards": "Board 9 / 感情台 / 遊戲台"
+    },
+    {
+      "item": "trailer",
+      "slot": "classifier_noun",
+      "peak_year": 2018,
+      "peak_n": 27,
+      "peak_per10k": 0.0317,
+      "other_interior_median_per10k": 0.0079,
+      "spike_ratio": 3.99,
+      "top_boards": "遊戲台 / 影視台 / 音樂台"
+    },
+    {
+      "item": "project",
+      "slot": "light_verb",
+      "peak_year": 2017,
+      "peak_n": 35,
+      "peak_per10k": 0.0423,
+      "other_interior_median_per10k": 0.0106,
+      "spike_ratio": 3.98,
+      "top_boards": "校園台 / 感情台 / 時事台"
+    },
+    {
+      "item": "story",
+      "slot": "classifier_noun",
+      "peak_year": 2021,
+      "peak_n": 87,
+      "peak_per10k": 0.0868,
+      "other_interior_median_per10k": 0.0219,
+      "spike_ratio": 3.97,
+      "top_boards": "娛樂台 / 時事台 / 影視台"
+    },
+    {
+      "item": "trip",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 26,
+      "peak_per10k": 0.0315,
+      "other_interior_median_per10k": 0.0081,
+      "spike_ratio": 3.9,
+      "top_boards": "旅遊台 / 感情台 / 吹水台"
+    },
+    {
+      "item": "gap",
+      "slot": "classifier_noun",
+      "peak_year": 2021,
+      "peak_n": 23,
+      "peak_per10k": 0.023,
+      "other_interior_median_per10k": 0.0062,
+      "spike_ratio": 3.72,
+      "top_boards": "房屋台 / 時事台 / 體育台"
+    },
+    {
+      "item": "cool",
+      "slot": "degree_adjective",
+      "peak_year": 2018,
+      "peak_n": 20,
+      "peak_per10k": 0.0235,
+      "other_interior_median_per10k": 0.0067,
+      "spike_ratio": 3.48,
+      "top_boards": "吹水台 / 感情台 / 影視台"
+    },
+    {
+      "item": "offer",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 91,
+      "peak_per10k": 0.1101,
+      "other_interior_median_per10k": 0.0321,
+      "spike_ratio": 3.43,
+      "top_boards": "上班台 / 校園台 / 體育台"
+    },
+    {
+      "item": "email",
+      "slot": "verb_object",
+      "peak_year": 2017,
+      "peak_n": 24,
+      "peak_per10k": 0.029,
+      "other_interior_median_per10k": 0.0087,
+      "spike_ratio": 3.32,
+      "top_boards": "上班台 / 校園台 / 時事台"
+    },
+    {
+      "item": "stage",
+      "slot": "classifier_noun",
+      "peak_year": 2018,
+      "peak_n": 20,
+      "peak_per10k": 0.0235,
+      "other_interior_median_per10k": 0.0071,
+      "spike_ratio": 3.29,
+      "top_boards": "音樂台 / 上班台 / 感情台"
+    },
+    {
+      "item": "standard",
+      "slot": "classifier_noun",
+      "peak_year": 2020,
+      "peak_n": 25,
+      "peak_per10k": 0.0246,
+      "other_interior_median_per10k": 0.0077,
+      "spike_ratio": 3.19,
+      "top_boards": "時事台 / 學術台 / 上班台"
+    },
+    {
+      "item": "apply",
+      "slot": "verb_aspect",
+      "peak_year": 2017,
+      "peak_n": 23,
+      "peak_per10k": 0.0278,
+      "other_interior_median_per10k": 0.0089,
+      "spike_ratio": 3.12,
+      "top_boards": "上班台 / 校園台 / Board 38"
+    },
+    {
+      "item": "like",
+      "slot": "verb_aspect",
+      "peak_year": 2020,
+      "peak_n": 34,
+      "peak_per10k": 0.0335,
+      "other_interior_median_per10k": 0.0109,
+      "spike_ratio": 3.06,
+      "top_boards": "時事台 / 娛樂台 / 政事台"
+    },
+    {
+      "item": "interview",
+      "slot": "classifier_noun",
+      "peak_year": 2017,
+      "peak_n": 28,
+      "peak_per10k": 0.0339,
+      "other_interior_median_per10k": 0.0111,
+      "spike_ratio": 3.05,
+      "top_boards": "上班台 / 校園台 / 感情台"
+    }
+  ],
+  "descriptively_stable_top20": [
+    {
+      "item": "keep",
+      "slot": "verb_aspect",
+      "forum_n": 2576,
+      "spoken_n": 4478,
+      "sen_slope": -0.00281
+    },
+    {
+      "item": "case",
+      "slot": "classifier_noun",
+      "forum_n": 559,
+      "spoken_n": 1067,
+      "sen_slope": 0.00241
+    },
+    {
+      "item": "like",
+      "slot": "verb_object",
+      "forum_n": 151,
+      "spoken_n": 1474,
+      "sen_slope": -0.00035
+    },
+    {
+      "item": "cut",
+      "slot": "verb_aspect",
+      "forum_n": 292,
+      "spoken_n": 345,
+      "sen_slope": -0.00122
+    },
+    {
+      "item": "step",
+      "slot": "classifier_noun",
+      "forum_n": 60,
+      "spoken_n": 577,
+      "sen_slope": -0.00023
+    },
+    {
+      "item": "check",
+      "slot": "verb_delimitative",
+      "forum_n": 310,
+      "spoken_n": 292,
+      "sen_slope": -0.00245
+    },
+    {
+      "item": "share",
+      "slot": "verb_object",
+      "forum_n": 61,
+      "spoken_n": 518,
+      "sen_slope": 0.0
+    },
+    {
+      "item": "post",
+      "slot": "verb_object",
+      "forum_n": 478,
+      "spoken_n": 79,
+      "sen_slope": -0.00199
+    },
+    {
+      "item": "group",
+      "slot": "classifier_noun",
+      "forum_n": 221,
+      "spoken_n": 278,
+      "sen_slope": -0.00098
+    },
+    {
+      "item": "team",
+      "slot": "classifier_noun",
+      "forum_n": 222,
+      "spoken_n": 197,
+      "sen_slope": -0.00123
+    },
+    {
+      "item": "offer",
+      "slot": "classifier_noun",
+      "forum_n": 285,
+      "spoken_n": 96,
+      "sen_slope": 0.0004
+    },
+    {
+      "item": "cheap",
+      "slot": "degree_adjective",
+      "forum_n": 208,
+      "spoken_n": 170,
+      "sen_slope": -0.00059
+    },
+    {
+      "item": "design",
+      "slot": "classifier_noun",
+      "forum_n": 93,
+      "spoken_n": 273,
+      "sen_slope": 0.00073
+    },
+    {
+      "item": "block",
+      "slot": "verb_object",
+      "forum_n": 302,
+      "spoken_n": 28,
+      "sen_slope": -0.00076
+    },
+    {
+      "item": "sell",
+      "slot": "verb_object",
+      "forum_n": 125,
+      "spoken_n": 205,
+      "sen_slope": -0.00013
+    },
+    {
+      "item": "skip",
+      "slot": "verb_aspect",
+      "forum_n": 100,
+      "spoken_n": 195,
+      "sen_slope": 0.0
+    },
+    {
+      "item": "search",
+      "slot": "verb_delimitative",
+      "forum_n": 155,
+      "spoken_n": 136,
+      "sen_slope": 0.00017
+    },
+    {
+      "item": "data",
+      "slot": "classifier_noun",
+      "forum_n": 70,
+      "spoken_n": 205,
+      "sen_slope": 0.0002
+    },
+    {
+      "item": "server",
+      "slot": "classifier_noun",
+      "forum_n": 171,
+      "spoken_n": 39,
+      "sen_slope": -0.00065
+    },
+    {
+      "item": "bug",
+      "slot": "classifier_noun",
+      "forum_n": 174,
+      "spoken_n": 24,
+      "sen_slope": -0.00116
+    }
+  ],
+  "board_summary_keys": [
+    "version",
+    "years",
+    "annual_coverage",
+    "archives",
+    "spoken",
+    "forum_tokens",
+    "forum_scanned",
+    "forum_analyzed",
+    "forum_dated",
+    "lexical_types",
+    "item_slot_rows",
+    "tested_item_slots",
+    "inventory_size",
+    "trend_counts",
+    "slots",
+    "board_years",
+    "fixed_board_weights",
+    "fixed_board_per10k",
+    "codemix_reference_only",
+    "parameters"
+  ]
+}

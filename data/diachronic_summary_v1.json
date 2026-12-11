@@ -1,0 +1,4202 @@
+{
+  "version": "1.0",
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "annual_coverage": [
+    {
+      "year": 2016,
+      "dated": 55689,
+      "records": 44095,
+      "tokens": 794030,
+      "boards": 30,
+      "months": 2,
+      "first_day": "2016-11-25",
+      "last_day": "2016-12-31"
+    },
+    {
+      "year": 2017,
+      "dated": 521903,
+      "records": 434394,
+      "tokens": 8265671,
+      "boards": 32,
+      "months": 12,
+      "first_day": "2017-01-01",
+      "last_day": "2017-12-31"
+    },
+    {
+      "year": 2018,
+      "dated": 456016,
+      "records": 386225,
+      "tokens": 8517953,
+      "boards": 33,
+      "months": 12,
+      "first_day": "2018-01-01",
+      "last_day": "2018-12-31"
+    },
+    {
+      "year": 2019,
+      "dated": 870459,
+      "records": 704246,
+      "tokens": 14281680,
+      "boards": 35,
+      "months": 12,
+      "first_day": "2019-01-01",
+      "last_day": "2019-12-31"
+    },
+    {
+      "year": 2020,
+      "dated": 648006,
+      "records": 514199,
+      "tokens": 10153424,
+      "boards": 35,
+      "months": 12,
+      "first_day": "2020-01-01",
+      "last_day": "2020-12-31"
+    },
+    {
+      "year": 2021,
+      "dated": 600105,
+      "records": 486314,
+      "tokens": 10017766,
+      "boards": 34,
+      "months": 12,
+      "first_day": "2021-01-01",
+      "last_day": "2021-12-31"
+    },
+    {
+      "year": 2022,
+      "dated": 32122,
+      "records": 25711,
+      "tokens": 560724,
+      "boards": 33,
+      "months": 2,
+      "first_day": "2022-01-01",
+      "last_day": "2022-02-17"
+    }
+  ],
+  "archives": [
+    {
+      "flow": {
+        "members": 36,
+        "windows": 207,
+        "window_bytes": 2604662784,
+        "page_lines": 102185,
+        "scanned": 1904217,
+        "analyzed": 1569091,
+        "no_han": 335090,
+        "invalid_page_lines": 5745,
+        "duplicate": 34,
+        "missing_or_oversize_body": 2
+      },
+      "dated_by_year": {
+        "2016": 55689,
+        "2017": 521903,
+        "2018": 456016,
+        "2019": 864136,
+        "2020": 5839,
+        "2021": 561,
+        "2022": 73
+      },
+      "bootstrap_clusters": 207
+    },
+    {
+      "flow": {
+        "members": 21,
+        "windows": 182,
+        "window_bytes": 2290089984,
+        "page_lines": 63132,
+        "scanned": 1280083,
+        "analyzed": 1026093,
+        "no_han": 253985,
+        "invalid_page_lines": 2023,
+        "duplicate": 3,
+        "missing_or_oversize_body": 2
+      },
+      "dated_by_year": {
+        "2019": 6323,
+        "2020": 642167,
+        "2021": 599544,
+        "2022": 32049
+      },
+      "bootstrap_clusters": 182
+    }
+  ],
+  "spoken": {
+    "flow": {
+      "files": 755,
+      "scanned": 1024113,
+      "analyzed": 1020378,
+      "no_han": 3735
+    },
+    "tokens": 96713108,
+    "bootstrap_clusters": 755
+  },
+  "forum_tokens": 52591248,
+  "forum_scanned": 3184300,
+  "forum_analyzed": 2595184,
+  "forum_dated": 3184300,
+  "lexical_types": 776,
+  "item_slot_rows": 1134,
+  "tested_item_slots": 233,
+  "inventory_size": 805,
+  "trend_counts": {
+    "inconclusive": 187,
+    "insufficient support": 901,
+    "descriptively stable": 46
+  },
+  "slots": [
+    {
+      "slot": "verb_aspect",
+      "pos": "verb",
+      "forum_n": 7616,
+      "spoken_n": 12196,
+      "forum_per10k": 1.4481496997371122,
+      "spoken_per10k": 1.26104932952832,
+      "n_2016": 110,
+      "per10k_2016": 1.385338085462766,
+      "n_2017": 1228,
+      "per10k_2017": 1.485662809468221,
+      "n_2018": 1102,
+      "per10k_2018": 1.2937380612454659,
+      "n_2019": 1848,
+      "per10k_2019": 1.2939654158334313,
+      "n_2020": 1646,
+      "per10k_2020": 1.6211280056855697,
+      "n_2021": 1608,
+      "per10k_2021": 1.6051482935416939,
+      "n_2022": 74,
+      "per10k_2022": 1.3197223589502143,
+      "sen_slope": 0.006496074426187104,
+      "mk_score": 3,
+      "mk_p": 0.7726190476190476,
+      "bh_q": 0.901388888888889,
+      "interior_sen_slope": 0.03751321821207558,
+      "spoken_minus_forum_log_odds": -0.13838585795775948,
+      "ci_low": -0.18666688893338942,
+      "ci_high": -0.08602088091804806,
+      "trend": "descriptively stable"
+    },
+    {
+      "slot": "verb_delimitative",
+      "pos": "verb",
+      "forum_n": 1767,
+      "spoken_n": 1302,
+      "forum_per10k": 0.33598746316117084,
+      "spoken_per10k": 0.13462497761937295,
+      "n_2016": 29,
+      "per10k_2016": 0.36522549525836556,
+      "n_2017": 320,
+      "per10k_2017": 0.38714340311875467,
+      "n_2018": 233,
+      "per10k_2018": 0.2735398986117909,
+      "n_2019": 473,
+      "per10k_2019": 0.33119352905260446,
+      "n_2020": 372,
+      "per10k_2020": 0.36637886884266824,
+      "n_2021": 320,
+      "per10k_2021": 0.31943249622720277,
+      "n_2022": 20,
+      "per10k_2022": 0.35668171863519305,
+      "sen_slope": -0.004848575103737596,
+      "mk_score": -3,
+      "mk_p": 0.7726190476190476,
+      "bh_q": 0.901388888888889,
+      "interior_sen_slope": -0.0064010139190314955,
+      "spoken_minus_forum_log_odds": -0.9144999849912452,
+      "ci_low": -1.020498086145167,
+      "ci_high": -0.8137072982470205,
+      "trend": "descriptively stable"
+    },
+    {
+      "slot": "verb_object",
+      "pos": "verb",
+      "forum_n": 3926,
+      "spoken_n": 7446,
+      "forum_per10k": 0.7465120432205754,
+      "spoken_per10k": 0.7699059779983495,
+      "n_2016": 66,
+      "per10k_2016": 0.8312028512776596,
+      "n_2017": 784,
+      "per10k_2017": 0.9485013376409489,
+      "n_2018": 573,
+      "per10k_2018": 0.6726968322083956,
+      "n_2019": 965,
+      "per10k_2019": 0.6756908150861803,
+      "n_2020": 798,
+      "per10k_2020": 0.7859417670334657,
+      "n_2021": 685,
+      "per10k_2021": 0.6837851872363558,
+      "n_2022": 55,
+      "per10k_2022": 0.980874726246781,
+      "sen_slope": 0.003696118342653413,
+      "mk_score": 3,
+      "mk_p": 0.7726190476190476,
+      "bh_q": 0.901388888888889,
+      "interior_sen_slope": -0.02559627032902149,
+      "spoken_minus_forum_log_odds": 0.03079879495626514,
+      "ci_low": -0.0451387899539859,
+      "ci_high": 0.10357034399048731,
+      "trend": "descriptively stable"
+    },
+    {
+      "slot": "degree_adjective",
+      "pos": "adjective",
+      "forum_n": 3210,
+      "spoken_n": 5798,
+      "forum_per10k": 0.6103677174574751,
+      "spoken_per10k": 0.5995050846675303,
+      "n_2016": 67,
+      "per10k_2016": 0.8437968338727756,
+      "n_2017": 631,
+      "per10k_2017": 0.7633983980247944,
+      "n_2018": 534,
+      "per10k_2018": 0.6269111839429027,
+      "n_2019": 580,
+      "per10k_2019": 0.4061146867875488,
+      "n_2020": 645,
+      "per10k_2020": 0.6352536838804328,
+      "n_2021": 718,
+      "per10k_2021": 0.7167266634097862,
+      "n_2022": 35,
+      "per10k_2022": 0.6241930076115879,
+      "sen_slope": -0.02784107808264129,
+      "mk_score": -9,
+      "mk_p": 0.2388888888888889,
+      "bh_q": 0.8361111111111111,
+      "interior_sen_slope": -0.003748341842493494,
+      "spoken_minus_forum_log_odds": -0.018027735291974878,
+      "ci_low": -0.09011439136516435,
+      "ci_high": 0.058003579342066035,
+      "trend": "inconclusive"
+    },
+    {
+      "slot": "classifier_noun",
+      "pos": "noun",
+      "forum_n": 35178,
+      "spoken_n": 49795,
+      "forum_per10k": 6.688945658790984,
+      "spoken_per10k": 5.148733303038922,
+      "n_2016": 713,
+      "per10k_2016": 8.979509590317747,
+      "n_2017": 6606,
+      "per10k_2017": 7.992091628132791,
+      "n_2018": 5326,
+      "per10k_2018": 6.2526759656926965,
+      "n_2019": 8403,
+      "per10k_2019": 5.883761574268574,
+      "n_2020": 6973,
+      "per10k_2020": 6.867634011935284,
+      "n_2021": 6659,
+      "per10k_2021": 6.647190601177948,
+      "n_2022": 498,
+      "per10k_2022": 8.881374794016308,
+      "sen_slope": -0.2204434107573361,
+      "mk_score": -3,
+      "mk_p": 0.7726190476190476,
+      "bh_q": 0.901388888888889,
+      "interior_sen_slope": -0.2783343337480235,
+      "spoken_minus_forum_log_odds": -0.2618638186107596,
+      "ci_low": -0.3114819216450436,
+      "ci_high": -0.20847631229904706,
+      "trend": "descriptively stable"
+    },
+    {
+      "slot": "discourse_tag",
+      "pos": "discourse marker",
+      "forum_n": 2104,
+      "spoken_n": 15645,
+      "forum_per10k": 0.4000665662088871,
+      "spoken_per10k": 1.6176711020392396,
+      "n_2016": 53,
+      "per10k_2016": 0.6674810775411508,
+      "n_2017": 459,
+      "per10k_2017": 0.5553088188484637,
+      "n_2018": 366,
+      "per10k_2018": 0.4296806991069333,
+      "n_2019": 567,
+      "per10k_2019": 0.39701211622162097,
+      "n_2020": 325,
+      "per10k_2020": 0.32008906552114835,
+      "n_2021": 318,
+      "per10k_2021": 0.3174360431257827,
+      "n_2022": 16,
+      "per10k_2022": 0.2853453749081545,
+      "sen_slope": -0.05946819393067025,
+      "mk_score": -21,
+      "mk_p": 0.0003968253968253968,
+      "bh_q": 0.002777777777777778,
+      "interior_sen_slope": -0.05713200536178136,
+      "spoken_minus_forum_log_odds": 1.397027975086683,
+      "ci_low": 1.328816883208343,
+      "ci_high": 1.4702852409229488,
+      "trend": "fading"
+    },
+    {
+      "slot": "light_verb",
+      "pos": "event noun or verb",
+      "forum_n": 531,
+      "spoken_n": 355,
+      "forum_per10k": 0.10096737008408699,
+      "spoken_per10k": 0.03670650311434516,
+      "n_2016": 13,
+      "per10k_2016": 0.1637217737365087,
+      "n_2017": 97,
+      "per10k_2017": 0.11735284407037251,
+      "n_2018": 83,
+      "per10k_2018": 0.09744125143681821,
+      "n_2019": 110,
+      "per10k_2019": 0.07702175094246615,
+      "n_2020": 99,
+      "per10k_2020": 0.09750405380490365,
+      "n_2021": 121,
+      "per10k_2021": 0.12078541263591104,
+      "n_2022": 8,
+      "per10k_2022": 0.14267268745407724,
+      "sen_slope": 3.140118404271891e-05,
+      "mk_score": 1,
+      "mk_p": 1.0,
+      "bh_q": 1.0,
+      "interior_sen_slope": 0.00044477166271367566,
+      "spoken_minus_forum_log_odds": -1.011383598795467,
+      "ci_low": -1.2023262973020035,
+      "ci_high": -0.8260156508006653,
+      "trend": "descriptively stable"
+    }
+  ],
+  "board_years": [
+    {
+      "year": 2016,
+      "board": 1,
+      "name": "吹水台",
+      "tokens": 56912,
+      "records": 4575,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 0,
+        "verb_object": 4,
+        "degree_adjective": 1,
+        "classifier_noun": 54,
+        "discourse_tag": 5,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2016,
+      "board": 4,
+      "name": "手機台",
+      "tokens": 11020,
+      "records": 950,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 3,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 21,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 5,
+      "name": "時事台",
+      "tokens": 86430,
+      "records": 2420,
+      "hits": {
+        "verb_aspect": 6,
+        "verb_delimitative": 3,
+        "verb_object": 2,
+        "degree_adjective": 1,
+        "classifier_noun": 22,
+        "discourse_tag": 4,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2016,
+      "board": 6,
+      "name": "體育台",
+      "tokens": 80406,
+      "records": 8190,
+      "hits": {
+        "verb_aspect": 9,
+        "verb_delimitative": 1,
+        "verb_object": 1,
+        "degree_adjective": 6,
+        "classifier_noun": 41,
+        "discourse_tag": 4,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 7,
+      "name": "娛樂台",
+      "tokens": 13391,
+      "records": 1024,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 3,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 8,
+      "name": "動漫台",
+      "tokens": 8079,
+      "records": 478,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 3,
+        "classifier_noun": 10,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 9,
+      "name": "Board 9",
+      "tokens": 34830,
+      "records": 3014,
+      "hits": {
+        "verb_aspect": 6,
+        "verb_delimitative": 0,
+        "verb_object": 3,
+        "degree_adjective": 2,
+        "classifier_noun": 45,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 10,
+      "name": "遊戲台",
+      "tokens": 22510,
+      "records": 475,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 0,
+        "verb_object": 3,
+        "degree_adjective": 0,
+        "classifier_noun": 17,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 11,
+      "name": "影視台",
+      "tokens": 46090,
+      "records": 1960,
+      "hits": {
+        "verb_aspect": 7,
+        "verb_delimitative": 3,
+        "verb_object": 1,
+        "degree_adjective": 6,
+        "classifier_noun": 54,
+        "discourse_tag": 5,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2016,
+      "board": 12,
+      "name": "講故台",
+      "tokens": 85474,
+      "records": 1491,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 2,
+        "verb_object": 2,
+        "degree_adjective": 14,
+        "classifier_noun": 11,
+        "discourse_tag": 1,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2016,
+      "board": 13,
+      "name": "潮流台",
+      "tokens": 5891,
+      "records": 377,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 3,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 14,
+      "name": "上班台",
+      "tokens": 30007,
+      "records": 1470,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 0,
+        "verb_object": 6,
+        "degree_adjective": 0,
+        "classifier_noun": 51,
+        "discourse_tag": 0,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2016,
+      "board": 15,
+      "name": "財經台",
+      "tokens": 1629,
+      "records": 111,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 6,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 16,
+      "name": "飲食台",
+      "tokens": 9334,
+      "records": 791,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 17,
+      "name": "旅遊台",
+      "tokens": 11966,
+      "records": 436,
+      "hits": {
+        "verb_aspect": 6,
+        "verb_delimitative": 1,
+        "verb_object": 2,
+        "degree_adjective": 0,
+        "classifier_noun": 6,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 18,
+      "name": "學術台",
+      "tokens": 40532,
+      "records": 1133,
+      "hits": {
+        "verb_aspect": 7,
+        "verb_delimitative": 3,
+        "verb_object": 5,
+        "degree_adjective": 3,
+        "classifier_noun": 49,
+        "discourse_tag": 3,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 19,
+      "name": "校園台",
+      "tokens": 43664,
+      "records": 2927,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 1,
+        "verb_object": 7,
+        "degree_adjective": 7,
+        "classifier_noun": 89,
+        "discourse_tag": 4,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2016,
+      "board": 20,
+      "name": "汽車台",
+      "tokens": 6032,
+      "records": 322,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 5,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 21,
+      "name": "音樂台",
+      "tokens": 38584,
+      "records": 2409,
+      "hits": {
+        "verb_aspect": 7,
+        "verb_delimitative": 3,
+        "verb_object": 4,
+        "degree_adjective": 8,
+        "classifier_noun": 46,
+        "discourse_tag": 8,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 22,
+      "name": "硬件台",
+      "tokens": 2791,
+      "records": 173,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 6,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 23,
+      "name": "攝影台",
+      "tokens": 17523,
+      "records": 1058,
+      "hits": {
+        "verb_aspect": 7,
+        "verb_delimitative": 1,
+        "verb_object": 4,
+        "degree_adjective": 3,
+        "classifier_noun": 14,
+        "discourse_tag": 0,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2016,
+      "board": 24,
+      "name": "玩具台",
+      "tokens": 261,
+      "records": 13,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 25,
+      "name": "寵物台",
+      "tokens": 172,
+      "records": 17,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 26,
+      "name": "軟件台",
+      "tokens": 641,
+      "records": 41,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 27,
+      "name": "活動台",
+      "tokens": 1096,
+      "records": 61,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 28,
+      "name": "站務台",
+      "tokens": 26074,
+      "records": 1217,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 0,
+        "verb_object": 8,
+        "degree_adjective": 2,
+        "classifier_noun": 75,
+        "discourse_tag": 2,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2016,
+      "board": 30,
+      "name": "感情台",
+      "tokens": 58860,
+      "records": 3375,
+      "hits": {
+        "verb_aspect": 11,
+        "verb_delimitative": 4,
+        "verb_object": 4,
+        "degree_adjective": 7,
+        "classifier_noun": 23,
+        "discourse_tag": 3,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 31,
+      "name": "創意台",
+      "tokens": 45883,
+      "records": 3277,
+      "hits": {
+        "verb_aspect": 8,
+        "verb_delimitative": 2,
+        "verb_object": 7,
+        "degree_adjective": 4,
+        "classifier_noun": 53,
+        "discourse_tag": 3,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 33,
+      "name": "政事台",
+      "tokens": 6159,
+      "records": 172,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 8,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2016,
+      "board": 34,
+      "name": "直播台",
+      "tokens": 1789,
+      "records": 138,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 1,
+      "name": "吹水台",
+      "tokens": 665937,
+      "records": 41152,
+      "hits": {
+        "verb_aspect": 94,
+        "verb_delimitative": 20,
+        "verb_object": 69,
+        "degree_adjective": 46,
+        "classifier_noun": 453,
+        "discourse_tag": 62,
+        "light_verb": 10
+      }
+    },
+    {
+      "year": 2017,
+      "board": 4,
+      "name": "手機台",
+      "tokens": 95255,
+      "records": 5164,
+      "hits": {
+        "verb_aspect": 19,
+        "verb_delimitative": 9,
+        "verb_object": 8,
+        "degree_adjective": 1,
+        "classifier_noun": 116,
+        "discourse_tag": 6,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2017,
+      "board": 5,
+      "name": "時事台",
+      "tokens": 937197,
+      "records": 31457,
+      "hits": {
+        "verb_aspect": 66,
+        "verb_delimitative": 19,
+        "verb_object": 46,
+        "degree_adjective": 19,
+        "classifier_noun": 462,
+        "discourse_tag": 37,
+        "light_verb": 11
+      }
+    },
+    {
+      "year": 2017,
+      "board": 6,
+      "name": "體育台",
+      "tokens": 838584,
+      "records": 64301,
+      "hits": {
+        "verb_aspect": 74,
+        "verb_delimitative": 15,
+        "verb_object": 47,
+        "degree_adjective": 59,
+        "classifier_noun": 352,
+        "discourse_tag": 30,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 7,
+      "name": "娛樂台",
+      "tokens": 183897,
+      "records": 12062,
+      "hits": {
+        "verb_aspect": 24,
+        "verb_delimitative": 10,
+        "verb_object": 19,
+        "degree_adjective": 19,
+        "classifier_noun": 108,
+        "discourse_tag": 8,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 8,
+      "name": "動漫台",
+      "tokens": 268977,
+      "records": 16105,
+      "hits": {
+        "verb_aspect": 40,
+        "verb_delimitative": 3,
+        "verb_object": 10,
+        "degree_adjective": 21,
+        "classifier_noun": 198,
+        "discourse_tag": 18,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2017,
+      "board": 9,
+      "name": "Board 9",
+      "tokens": 396888,
+      "records": 27139,
+      "hits": {
+        "verb_aspect": 63,
+        "verb_delimitative": 18,
+        "verb_object": 56,
+        "degree_adjective": 5,
+        "classifier_noun": 478,
+        "discourse_tag": 42,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 10,
+      "name": "遊戲台",
+      "tokens": 477231,
+      "records": 28565,
+      "hits": {
+        "verb_aspect": 82,
+        "verb_delimitative": 21,
+        "verb_object": 64,
+        "degree_adjective": 23,
+        "classifier_noun": 695,
+        "discourse_tag": 39,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 11,
+      "name": "影視台",
+      "tokens": 248976,
+      "records": 16864,
+      "hits": {
+        "verb_aspect": 29,
+        "verb_delimitative": 6,
+        "verb_object": 10,
+        "degree_adjective": 67,
+        "classifier_noun": 137,
+        "discourse_tag": 11,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 12,
+      "name": "講故台",
+      "tokens": 530662,
+      "records": 7802,
+      "hits": {
+        "verb_aspect": 48,
+        "verb_delimitative": 12,
+        "verb_object": 23,
+        "degree_adjective": 39,
+        "classifier_noun": 188,
+        "discourse_tag": 26,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2017,
+      "board": 13,
+      "name": "潮流台",
+      "tokens": 161817,
+      "records": 8894,
+      "hits": {
+        "verb_aspect": 29,
+        "verb_delimitative": 4,
+        "verb_object": 17,
+        "degree_adjective": 16,
+        "classifier_noun": 167,
+        "discourse_tag": 7,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2017,
+      "board": 14,
+      "name": "上班台",
+      "tokens": 365308,
+      "records": 18020,
+      "hits": {
+        "verb_aspect": 91,
+        "verb_delimitative": 15,
+        "verb_object": 71,
+        "degree_adjective": 27,
+        "classifier_noun": 531,
+        "discourse_tag": 28,
+        "light_verb": 19
+      }
+    },
+    {
+      "year": 2017,
+      "board": 15,
+      "name": "財經台",
+      "tokens": 134920,
+      "records": 6777,
+      "hits": {
+        "verb_aspect": 10,
+        "verb_delimitative": 8,
+        "verb_object": 20,
+        "degree_adjective": 3,
+        "classifier_noun": 110,
+        "discourse_tag": 3,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2017,
+      "board": 16,
+      "name": "飲食台",
+      "tokens": 160643,
+      "records": 8740,
+      "hits": {
+        "verb_aspect": 27,
+        "verb_delimitative": 11,
+        "verb_object": 13,
+        "degree_adjective": 14,
+        "classifier_noun": 262,
+        "discourse_tag": 7,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 17,
+      "name": "旅遊台",
+      "tokens": 231666,
+      "records": 7963,
+      "hits": {
+        "verb_aspect": 77,
+        "verb_delimitative": 22,
+        "verb_object": 26,
+        "degree_adjective": 28,
+        "classifier_noun": 219,
+        "discourse_tag": 9,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 18,
+      "name": "學術台",
+      "tokens": 242369,
+      "records": 7399,
+      "hits": {
+        "verb_aspect": 42,
+        "verb_delimitative": 11,
+        "verb_object": 15,
+        "degree_adjective": 7,
+        "classifier_noun": 214,
+        "discourse_tag": 11,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2017,
+      "board": 19,
+      "name": "校園台",
+      "tokens": 327101,
+      "records": 14584,
+      "hits": {
+        "verb_aspect": 47,
+        "verb_delimitative": 18,
+        "verb_object": 41,
+        "degree_adjective": 11,
+        "classifier_noun": 429,
+        "discourse_tag": 13,
+        "light_verb": 17
+      }
+    },
+    {
+      "year": 2017,
+      "board": 20,
+      "name": "汽車台",
+      "tokens": 68826,
+      "records": 3049,
+      "hits": {
+        "verb_aspect": 15,
+        "verb_delimitative": 1,
+        "verb_object": 4,
+        "degree_adjective": 5,
+        "classifier_noun": 15,
+        "discourse_tag": 5,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 21,
+      "name": "音樂台",
+      "tokens": 270117,
+      "records": 18852,
+      "hits": {
+        "verb_aspect": 60,
+        "verb_delimitative": 10,
+        "verb_object": 22,
+        "degree_adjective": 52,
+        "classifier_noun": 236,
+        "discourse_tag": 27,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 22,
+      "name": "硬件台",
+      "tokens": 116972,
+      "records": 4797,
+      "hits": {
+        "verb_aspect": 22,
+        "verb_delimitative": 12,
+        "verb_object": 8,
+        "degree_adjective": 3,
+        "classifier_noun": 217,
+        "discourse_tag": 10,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2017,
+      "board": 23,
+      "name": "攝影台",
+      "tokens": 42176,
+      "records": 2131,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 6,
+        "verb_object": 3,
+        "degree_adjective": 3,
+        "classifier_noun": 38,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 24,
+      "name": "玩具台",
+      "tokens": 20027,
+      "records": 1159,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 2,
+        "verb_object": 3,
+        "degree_adjective": 0,
+        "classifier_noun": 18,
+        "discourse_tag": 5,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 25,
+      "name": "寵物台",
+      "tokens": 34902,
+      "records": 1319,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 6,
+        "verb_object": 5,
+        "degree_adjective": 10,
+        "classifier_noun": 20,
+        "discourse_tag": 6,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 26,
+      "name": "軟件台",
+      "tokens": 37375,
+      "records": 1983,
+      "hits": {
+        "verb_aspect": 16,
+        "verb_delimitative": 9,
+        "verb_object": 8,
+        "degree_adjective": 0,
+        "classifier_noun": 91,
+        "discourse_tag": 2,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2017,
+      "board": 27,
+      "name": "活動台",
+      "tokens": 2651,
+      "records": 167,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 28,
+      "name": "站務台",
+      "tokens": 9266,
+      "records": 528,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 35,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 30,
+      "name": "感情台",
+      "tokens": 962813,
+      "records": 56178,
+      "hits": {
+        "verb_aspect": 189,
+        "verb_delimitative": 36,
+        "verb_object": 131,
+        "degree_adjective": 137,
+        "classifier_noun": 514,
+        "discourse_tag": 29,
+        "light_verb": 7
+      }
+    },
+    {
+      "year": 2017,
+      "board": 31,
+      "name": "創意台",
+      "tokens": 385049,
+      "records": 19266,
+      "hits": {
+        "verb_aspect": 47,
+        "verb_delimitative": 12,
+        "verb_object": 41,
+        "degree_adjective": 16,
+        "classifier_noun": 255,
+        "discourse_tag": 15,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 32,
+      "name": "Board 32",
+      "tokens": 1616,
+      "records": 164,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 5,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 33,
+      "name": "政事台",
+      "tokens": 28862,
+      "records": 650,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 5,
+        "discourse_tag": 0,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2017,
+      "board": 34,
+      "name": "直播台",
+      "tokens": 7586,
+      "records": 161,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 2,
+        "verb_object": 3,
+        "degree_adjective": 0,
+        "classifier_noun": 28,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2017,
+      "board": 35,
+      "name": "電訊台",
+      "tokens": 10005,
+      "records": 1002,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 8,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 1,
+      "name": "吹水台",
+      "tokens": 322164,
+      "records": 16902,
+      "hits": {
+        "verb_aspect": 56,
+        "verb_delimitative": 8,
+        "verb_object": 26,
+        "degree_adjective": 30,
+        "classifier_noun": 224,
+        "discourse_tag": 21,
+        "light_verb": 9
+      }
+    },
+    {
+      "year": 2018,
+      "board": 4,
+      "name": "手機台",
+      "tokens": 76679,
+      "records": 3803,
+      "hits": {
+        "verb_aspect": 17,
+        "verb_delimitative": 1,
+        "verb_object": 7,
+        "degree_adjective": 1,
+        "classifier_noun": 119,
+        "discourse_tag": 3,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2018,
+      "board": 5,
+      "name": "時事台",
+      "tokens": 1276512,
+      "records": 39858,
+      "hits": {
+        "verb_aspect": 73,
+        "verb_delimitative": 27,
+        "verb_object": 75,
+        "degree_adjective": 32,
+        "classifier_noun": 532,
+        "discourse_tag": 29,
+        "light_verb": 6
+      }
+    },
+    {
+      "year": 2018,
+      "board": 6,
+      "name": "體育台",
+      "tokens": 1136129,
+      "records": 81909,
+      "hits": {
+        "verb_aspect": 91,
+        "verb_delimitative": 9,
+        "verb_object": 55,
+        "degree_adjective": 70,
+        "classifier_noun": 355,
+        "discourse_tag": 34,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2018,
+      "board": 7,
+      "name": "娛樂台",
+      "tokens": 175210,
+      "records": 9770,
+      "hits": {
+        "verb_aspect": 19,
+        "verb_delimitative": 1,
+        "verb_object": 8,
+        "degree_adjective": 19,
+        "classifier_noun": 117,
+        "discourse_tag": 5,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2018,
+      "board": 8,
+      "name": "動漫台",
+      "tokens": 147183,
+      "records": 8819,
+      "hits": {
+        "verb_aspect": 19,
+        "verb_delimitative": 3,
+        "verb_object": 6,
+        "degree_adjective": 9,
+        "classifier_noun": 107,
+        "discourse_tag": 9,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2018,
+      "board": 9,
+      "name": "Board 9",
+      "tokens": 311738,
+      "records": 22041,
+      "hits": {
+        "verb_aspect": 53,
+        "verb_delimitative": 8,
+        "verb_object": 13,
+        "degree_adjective": 8,
+        "classifier_noun": 392,
+        "discourse_tag": 25,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 10,
+      "name": "遊戲台",
+      "tokens": 432595,
+      "records": 25345,
+      "hits": {
+        "verb_aspect": 71,
+        "verb_delimitative": 21,
+        "verb_object": 31,
+        "degree_adjective": 17,
+        "classifier_noun": 645,
+        "discourse_tag": 25,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2018,
+      "board": 11,
+      "name": "影視台",
+      "tokens": 287690,
+      "records": 16774,
+      "hits": {
+        "verb_aspect": 44,
+        "verb_delimitative": 12,
+        "verb_object": 26,
+        "degree_adjective": 65,
+        "classifier_noun": 187,
+        "discourse_tag": 11,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 12,
+      "name": "講故台",
+      "tokens": 1069364,
+      "records": 7598,
+      "hits": {
+        "verb_aspect": 21,
+        "verb_delimitative": 4,
+        "verb_object": 12,
+        "degree_adjective": 20,
+        "classifier_noun": 96,
+        "discourse_tag": 23,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2018,
+      "board": 13,
+      "name": "潮流台",
+      "tokens": 144567,
+      "records": 6869,
+      "hits": {
+        "verb_aspect": 21,
+        "verb_delimitative": 10,
+        "verb_object": 13,
+        "degree_adjective": 20,
+        "classifier_noun": 147,
+        "discourse_tag": 6,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 14,
+      "name": "上班台",
+      "tokens": 346037,
+      "records": 14329,
+      "hits": {
+        "verb_aspect": 75,
+        "verb_delimitative": 21,
+        "verb_object": 48,
+        "degree_adjective": 24,
+        "classifier_noun": 510,
+        "discourse_tag": 32,
+        "light_verb": 30
+      }
+    },
+    {
+      "year": 2018,
+      "board": 15,
+      "name": "財經台",
+      "tokens": 368221,
+      "records": 20981,
+      "hits": {
+        "verb_aspect": 47,
+        "verb_delimitative": 5,
+        "verb_object": 35,
+        "degree_adjective": 25,
+        "classifier_noun": 173,
+        "discourse_tag": 16,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2018,
+      "board": 16,
+      "name": "飲食台",
+      "tokens": 71414,
+      "records": 4300,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 2,
+        "verb_object": 2,
+        "degree_adjective": 2,
+        "classifier_noun": 48,
+        "discourse_tag": 4,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 17,
+      "name": "旅遊台",
+      "tokens": 157270,
+      "records": 5153,
+      "hits": {
+        "verb_aspect": 37,
+        "verb_delimitative": 8,
+        "verb_object": 17,
+        "degree_adjective": 13,
+        "classifier_noun": 115,
+        "discourse_tag": 23,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 18,
+      "name": "學術台",
+      "tokens": 382343,
+      "records": 8913,
+      "hits": {
+        "verb_aspect": 61,
+        "verb_delimitative": 15,
+        "verb_object": 18,
+        "degree_adjective": 12,
+        "classifier_noun": 221,
+        "discourse_tag": 12,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2018,
+      "board": 19,
+      "name": "校園台",
+      "tokens": 243503,
+      "records": 10245,
+      "hits": {
+        "verb_aspect": 46,
+        "verb_delimitative": 9,
+        "verb_object": 17,
+        "degree_adjective": 10,
+        "classifier_noun": 229,
+        "discourse_tag": 15,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2018,
+      "board": 20,
+      "name": "汽車台",
+      "tokens": 117770,
+      "records": 4288,
+      "hits": {
+        "verb_aspect": 30,
+        "verb_delimitative": 5,
+        "verb_object": 12,
+        "degree_adjective": 8,
+        "classifier_noun": 48,
+        "discourse_tag": 4,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 21,
+      "name": "音樂台",
+      "tokens": 158302,
+      "records": 8982,
+      "hits": {
+        "verb_aspect": 35,
+        "verb_delimitative": 4,
+        "verb_object": 15,
+        "degree_adjective": 27,
+        "classifier_noun": 143,
+        "discourse_tag": 6,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 22,
+      "name": "硬件台",
+      "tokens": 166548,
+      "records": 6475,
+      "hits": {
+        "verb_aspect": 31,
+        "verb_delimitative": 8,
+        "verb_object": 12,
+        "degree_adjective": 10,
+        "classifier_noun": 295,
+        "discourse_tag": 13,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2018,
+      "board": 23,
+      "name": "攝影台",
+      "tokens": 53364,
+      "records": 2253,
+      "hits": {
+        "verb_aspect": 8,
+        "verb_delimitative": 3,
+        "verb_object": 7,
+        "degree_adjective": 8,
+        "classifier_noun": 38,
+        "discourse_tag": 3,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 24,
+      "name": "玩具台",
+      "tokens": 36270,
+      "records": 2409,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 1,
+        "verb_object": 2,
+        "degree_adjective": 0,
+        "classifier_noun": 24,
+        "discourse_tag": 3,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2018,
+      "board": 25,
+      "name": "寵物台",
+      "tokens": 23194,
+      "records": 1031,
+      "hits": {
+        "verb_aspect": 7,
+        "verb_delimitative": 6,
+        "verb_object": 0,
+        "degree_adjective": 1,
+        "classifier_noun": 3,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 26,
+      "name": "軟件台",
+      "tokens": 8951,
+      "records": 416,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 1,
+        "verb_object": 1,
+        "degree_adjective": 2,
+        "classifier_noun": 34,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 27,
+      "name": "活動台",
+      "tokens": 2806,
+      "records": 239,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 1,
+        "verb_object": 1,
+        "degree_adjective": 1,
+        "classifier_noun": 7,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 28,
+      "name": "站務台",
+      "tokens": 3021,
+      "records": 193,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 2,
+        "verb_object": 3,
+        "degree_adjective": 0,
+        "classifier_noun": 7,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 30,
+      "name": "感情台",
+      "tokens": 580138,
+      "records": 37420,
+      "hits": {
+        "verb_aspect": 147,
+        "verb_delimitative": 15,
+        "verb_object": 79,
+        "degree_adjective": 77,
+        "classifier_noun": 256,
+        "discourse_tag": 34,
+        "light_verb": 9
+      }
+    },
+    {
+      "year": 2018,
+      "board": 31,
+      "name": "創意台",
+      "tokens": 216603,
+      "records": 12011,
+      "hits": {
+        "verb_aspect": 32,
+        "verb_delimitative": 9,
+        "verb_object": 19,
+        "degree_adjective": 15,
+        "classifier_noun": 142,
+        "discourse_tag": 6,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 32,
+      "name": "Board 32",
+      "tokens": 7172,
+      "records": 129,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 4,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 33,
+      "name": "政事台",
+      "tokens": 54413,
+      "records": 822,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 0,
+        "verb_object": 5,
+        "degree_adjective": 0,
+        "classifier_noun": 21,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 34,
+      "name": "直播台",
+      "tokens": 3420,
+      "records": 80,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2018,
+      "board": 35,
+      "name": "電訊台",
+      "tokens": 6705,
+      "records": 400,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 5,
+        "discourse_tag": 0,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2018,
+      "board": 36,
+      "name": "健康台",
+      "tokens": 130657,
+      "records": 5468,
+      "hits": {
+        "verb_aspect": 50,
+        "verb_delimitative": 14,
+        "verb_object": 7,
+        "degree_adjective": 8,
+        "classifier_noun": 81,
+        "discourse_tag": 3,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 1,
+      "name": "吹水台",
+      "tokens": 1024426,
+      "records": 45820,
+      "hits": {
+        "verb_aspect": 131,
+        "verb_delimitative": 39,
+        "verb_object": 82,
+        "degree_adjective": 32,
+        "classifier_noun": 594,
+        "discourse_tag": 43,
+        "light_verb": 6
+      }
+    },
+    {
+      "year": 2019,
+      "board": 4,
+      "name": "手機台",
+      "tokens": 142688,
+      "records": 8007,
+      "hits": {
+        "verb_aspect": 54,
+        "verb_delimitative": 7,
+        "verb_object": 12,
+        "degree_adjective": 9,
+        "classifier_noun": 197,
+        "discourse_tag": 7,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2019,
+      "board": 5,
+      "name": "時事台",
+      "tokens": 6166471,
+      "records": 274450,
+      "hits": {
+        "verb_aspect": 694,
+        "verb_delimitative": 202,
+        "verb_object": 310,
+        "degree_adjective": 96,
+        "classifier_noun": 3112,
+        "discourse_tag": 223,
+        "light_verb": 64
+      }
+    },
+    {
+      "year": 2019,
+      "board": 6,
+      "name": "體育台",
+      "tokens": 1131990,
+      "records": 91832,
+      "hits": {
+        "verb_aspect": 108,
+        "verb_delimitative": 17,
+        "verb_object": 51,
+        "degree_adjective": 62,
+        "classifier_noun": 366,
+        "discourse_tag": 38,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2019,
+      "board": 7,
+      "name": "娛樂台",
+      "tokens": 317554,
+      "records": 18674,
+      "hits": {
+        "verb_aspect": 48,
+        "verb_delimitative": 10,
+        "verb_object": 26,
+        "degree_adjective": 33,
+        "classifier_noun": 222,
+        "discourse_tag": 16,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2019,
+      "board": 8,
+      "name": "動漫台",
+      "tokens": 86135,
+      "records": 5724,
+      "hits": {
+        "verb_aspect": 9,
+        "verb_delimitative": 3,
+        "verb_object": 6,
+        "degree_adjective": 1,
+        "classifier_noun": 64,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 9,
+      "name": "Board 9",
+      "tokens": 367800,
+      "records": 27381,
+      "hits": {
+        "verb_aspect": 56,
+        "verb_delimitative": 10,
+        "verb_object": 28,
+        "degree_adjective": 11,
+        "classifier_noun": 344,
+        "discourse_tag": 14,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 10,
+      "name": "遊戲台",
+      "tokens": 432228,
+      "records": 25189,
+      "hits": {
+        "verb_aspect": 68,
+        "verb_delimitative": 12,
+        "verb_object": 23,
+        "degree_adjective": 11,
+        "classifier_noun": 480,
+        "discourse_tag": 25,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 11,
+      "name": "影視台",
+      "tokens": 452085,
+      "records": 25820,
+      "hits": {
+        "verb_aspect": 63,
+        "verb_delimitative": 13,
+        "verb_object": 30,
+        "degree_adjective": 65,
+        "classifier_noun": 297,
+        "discourse_tag": 25,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2019,
+      "board": 12,
+      "name": "講故台",
+      "tokens": 533550,
+      "records": 5126,
+      "hits": {
+        "verb_aspect": 15,
+        "verb_delimitative": 1,
+        "verb_object": 11,
+        "degree_adjective": 10,
+        "classifier_noun": 78,
+        "discourse_tag": 12,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2019,
+      "board": 13,
+      "name": "潮流台",
+      "tokens": 91862,
+      "records": 5099,
+      "hits": {
+        "verb_aspect": 23,
+        "verb_delimitative": 8,
+        "verb_object": 11,
+        "degree_adjective": 10,
+        "classifier_noun": 81,
+        "discourse_tag": 6,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 14,
+      "name": "上班台",
+      "tokens": 209983,
+      "records": 10016,
+      "hits": {
+        "verb_aspect": 28,
+        "verb_delimitative": 7,
+        "verb_object": 27,
+        "degree_adjective": 15,
+        "classifier_noun": 256,
+        "discourse_tag": 9,
+        "light_verb": 6
+      }
+    },
+    {
+      "year": 2019,
+      "board": 15,
+      "name": "財經台",
+      "tokens": 248344,
+      "records": 13202,
+      "hits": {
+        "verb_aspect": 40,
+        "verb_delimitative": 7,
+        "verb_object": 16,
+        "degree_adjective": 7,
+        "classifier_noun": 126,
+        "discourse_tag": 12,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 16,
+      "name": "飲食台",
+      "tokens": 158207,
+      "records": 9874,
+      "hits": {
+        "verb_aspect": 19,
+        "verb_delimitative": 5,
+        "verb_object": 9,
+        "degree_adjective": 8,
+        "classifier_noun": 74,
+        "discourse_tag": 7,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 17,
+      "name": "旅遊台",
+      "tokens": 164470,
+      "records": 5481,
+      "hits": {
+        "verb_aspect": 34,
+        "verb_delimitative": 14,
+        "verb_object": 11,
+        "degree_adjective": 24,
+        "classifier_noun": 112,
+        "discourse_tag": 14,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 18,
+      "name": "學術台",
+      "tokens": 187009,
+      "records": 6183,
+      "hits": {
+        "verb_aspect": 18,
+        "verb_delimitative": 3,
+        "verb_object": 9,
+        "degree_adjective": 3,
+        "classifier_noun": 126,
+        "discourse_tag": 6,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2019,
+      "board": 19,
+      "name": "校園台",
+      "tokens": 156935,
+      "records": 7992,
+      "hits": {
+        "verb_aspect": 37,
+        "verb_delimitative": 7,
+        "verb_object": 14,
+        "degree_adjective": 8,
+        "classifier_noun": 146,
+        "discourse_tag": 10,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2019,
+      "board": 20,
+      "name": "汽車台",
+      "tokens": 49624,
+      "records": 2604,
+      "hits": {
+        "verb_aspect": 12,
+        "verb_delimitative": 2,
+        "verb_object": 6,
+        "degree_adjective": 1,
+        "classifier_noun": 22,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 21,
+      "name": "音樂台",
+      "tokens": 196329,
+      "records": 9894,
+      "hits": {
+        "verb_aspect": 38,
+        "verb_delimitative": 7,
+        "verb_object": 22,
+        "degree_adjective": 25,
+        "classifier_noun": 137,
+        "discourse_tag": 5,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2019,
+      "board": 22,
+      "name": "硬件台",
+      "tokens": 242148,
+      "records": 9114,
+      "hits": {
+        "verb_aspect": 32,
+        "verb_delimitative": 14,
+        "verb_object": 5,
+        "degree_adjective": 12,
+        "classifier_noun": 347,
+        "discourse_tag": 14,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2019,
+      "board": 23,
+      "name": "攝影台",
+      "tokens": 18059,
+      "records": 828,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 1,
+        "verb_object": 3,
+        "degree_adjective": 2,
+        "classifier_noun": 16,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 24,
+      "name": "玩具台",
+      "tokens": 169467,
+      "records": 12226,
+      "hits": {
+        "verb_aspect": 22,
+        "verb_delimitative": 15,
+        "verb_object": 7,
+        "degree_adjective": 5,
+        "classifier_noun": 156,
+        "discourse_tag": 2,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2019,
+      "board": 25,
+      "name": "寵物台",
+      "tokens": 9408,
+      "records": 412,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 2,
+        "verb_object": 2,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 26,
+      "name": "軟件台",
+      "tokens": 19994,
+      "records": 707,
+      "hits": {
+        "verb_aspect": 11,
+        "verb_delimitative": 2,
+        "verb_object": 4,
+        "degree_adjective": 0,
+        "classifier_noun": 97,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 27,
+      "name": "活動台",
+      "tokens": 8707,
+      "records": 344,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 28,
+      "name": "站務台",
+      "tokens": 92530,
+      "records": 2025,
+      "hits": {
+        "verb_aspect": 22,
+        "verb_delimitative": 0,
+        "verb_object": 99,
+        "degree_adjective": 1,
+        "classifier_noun": 211,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 30,
+      "name": "感情台",
+      "tokens": 637670,
+      "records": 36437,
+      "hits": {
+        "verb_aspect": 140,
+        "verb_delimitative": 22,
+        "verb_object": 82,
+        "degree_adjective": 84,
+        "classifier_noun": 245,
+        "discourse_tag": 24,
+        "light_verb": 6
+      }
+    },
+    {
+      "year": 2019,
+      "board": 31,
+      "name": "創意台",
+      "tokens": 265087,
+      "records": 14920,
+      "hits": {
+        "verb_aspect": 47,
+        "verb_delimitative": 16,
+        "verb_object": 19,
+        "degree_adjective": 36,
+        "classifier_noun": 185,
+        "discourse_tag": 20,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2019,
+      "board": 32,
+      "name": "Board 32",
+      "tokens": 18,
+      "records": 2,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 33,
+      "name": "政事台",
+      "tokens": 475732,
+      "records": 14505,
+      "hits": {
+        "verb_aspect": 41,
+        "verb_delimitative": 14,
+        "verb_object": 23,
+        "degree_adjective": 6,
+        "classifier_noun": 215,
+        "discourse_tag": 21,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2019,
+      "board": 34,
+      "name": "直播台",
+      "tokens": 4398,
+      "records": 106,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 35,
+      "name": "電訊台",
+      "tokens": 62093,
+      "records": 8065,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 8,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 36,
+      "name": "健康台",
+      "tokens": 76758,
+      "records": 3273,
+      "hits": {
+        "verb_aspect": 28,
+        "verb_delimitative": 6,
+        "verb_object": 10,
+        "degree_adjective": 3,
+        "classifier_noun": 35,
+        "discourse_tag": 3,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2019,
+      "board": 37,
+      "name": "房屋台",
+      "tokens": 80325,
+      "records": 2841,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 4,
+        "verb_object": 7,
+        "degree_adjective": 0,
+        "classifier_noun": 50,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2019,
+      "board": 38,
+      "name": "Board 38",
+      "tokens": 1596,
+      "records": 73,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 1,
+      "name": "吹水台",
+      "tokens": 380641,
+      "records": 16813,
+      "hits": {
+        "verb_aspect": 55,
+        "verb_delimitative": 23,
+        "verb_object": 40,
+        "degree_adjective": 17,
+        "classifier_noun": 259,
+        "discourse_tag": 7,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2020,
+      "board": 4,
+      "name": "手機台",
+      "tokens": 140951,
+      "records": 6831,
+      "hits": {
+        "verb_aspect": 56,
+        "verb_delimitative": 16,
+        "verb_object": 13,
+        "degree_adjective": 6,
+        "classifier_noun": 216,
+        "discourse_tag": 7,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 5,
+      "name": "時事台",
+      "tokens": 3094208,
+      "records": 144218,
+      "hits": {
+        "verb_aspect": 380,
+        "verb_delimitative": 86,
+        "verb_object": 205,
+        "degree_adjective": 58,
+        "classifier_noun": 1427,
+        "discourse_tag": 98,
+        "light_verb": 33
+      }
+    },
+    {
+      "year": 2020,
+      "board": 6,
+      "name": "體育台",
+      "tokens": 1019184,
+      "records": 76111,
+      "hits": {
+        "verb_aspect": 119,
+        "verb_delimitative": 11,
+        "verb_object": 48,
+        "degree_adjective": 64,
+        "classifier_noun": 458,
+        "discourse_tag": 19,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2020,
+      "board": 7,
+      "name": "娛樂台",
+      "tokens": 370312,
+      "records": 20543,
+      "hits": {
+        "verb_aspect": 66,
+        "verb_delimitative": 16,
+        "verb_object": 38,
+        "degree_adjective": 40,
+        "classifier_noun": 257,
+        "discourse_tag": 13,
+        "light_verb": 12
+      }
+    },
+    {
+      "year": 2020,
+      "board": 8,
+      "name": "動漫台",
+      "tokens": 253486,
+      "records": 13080,
+      "hits": {
+        "verb_aspect": 62,
+        "verb_delimitative": 4,
+        "verb_object": 10,
+        "degree_adjective": 21,
+        "classifier_noun": 183,
+        "discourse_tag": 12,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2020,
+      "board": 9,
+      "name": "Board 9",
+      "tokens": 382487,
+      "records": 23490,
+      "hits": {
+        "verb_aspect": 55,
+        "verb_delimitative": 4,
+        "verb_object": 26,
+        "degree_adjective": 19,
+        "classifier_noun": 506,
+        "discourse_tag": 17,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2020,
+      "board": 10,
+      "name": "遊戲台",
+      "tokens": 358884,
+      "records": 21445,
+      "hits": {
+        "verb_aspect": 74,
+        "verb_delimitative": 14,
+        "verb_object": 26,
+        "degree_adjective": 16,
+        "classifier_noun": 538,
+        "discourse_tag": 17,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2020,
+      "board": 11,
+      "name": "影視台",
+      "tokens": 399719,
+      "records": 23523,
+      "hits": {
+        "verb_aspect": 80,
+        "verb_delimitative": 12,
+        "verb_object": 23,
+        "degree_adjective": 86,
+        "classifier_noun": 313,
+        "discourse_tag": 16,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2020,
+      "board": 12,
+      "name": "講故台",
+      "tokens": 367701,
+      "records": 2762,
+      "hits": {
+        "verb_aspect": 14,
+        "verb_delimitative": 3,
+        "verb_object": 6,
+        "degree_adjective": 18,
+        "classifier_noun": 52,
+        "discourse_tag": 4,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2020,
+      "board": 13,
+      "name": "潮流台",
+      "tokens": 96003,
+      "records": 4173,
+      "hits": {
+        "verb_aspect": 22,
+        "verb_delimitative": 7,
+        "verb_object": 11,
+        "degree_adjective": 15,
+        "classifier_noun": 122,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 14,
+      "name": "上班台",
+      "tokens": 364526,
+      "records": 17448,
+      "hits": {
+        "verb_aspect": 74,
+        "verb_delimitative": 17,
+        "verb_object": 47,
+        "degree_adjective": 29,
+        "classifier_noun": 427,
+        "discourse_tag": 11,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2020,
+      "board": 15,
+      "name": "財經台",
+      "tokens": 451194,
+      "records": 27846,
+      "hits": {
+        "verb_aspect": 79,
+        "verb_delimitative": 14,
+        "verb_object": 26,
+        "degree_adjective": 18,
+        "classifier_noun": 317,
+        "discourse_tag": 15,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2020,
+      "board": 16,
+      "name": "飲食台",
+      "tokens": 129321,
+      "records": 8528,
+      "hits": {
+        "verb_aspect": 18,
+        "verb_delimitative": 10,
+        "verb_object": 8,
+        "degree_adjective": 9,
+        "classifier_noun": 73,
+        "discourse_tag": 5,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 17,
+      "name": "旅遊台",
+      "tokens": 97946,
+      "records": 2471,
+      "hits": {
+        "verb_aspect": 25,
+        "verb_delimitative": 3,
+        "verb_object": 6,
+        "degree_adjective": 10,
+        "classifier_noun": 61,
+        "discourse_tag": 4,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 18,
+      "name": "學術台",
+      "tokens": 284455,
+      "records": 11221,
+      "hits": {
+        "verb_aspect": 70,
+        "verb_delimitative": 16,
+        "verb_object": 22,
+        "degree_adjective": 6,
+        "classifier_noun": 232,
+        "discourse_tag": 10,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2020,
+      "board": 19,
+      "name": "校園台",
+      "tokens": 151413,
+      "records": 7704,
+      "hits": {
+        "verb_aspect": 33,
+        "verb_delimitative": 11,
+        "verb_object": 26,
+        "degree_adjective": 9,
+        "classifier_noun": 213,
+        "discourse_tag": 2,
+        "light_verb": 8
+      }
+    },
+    {
+      "year": 2020,
+      "board": 20,
+      "name": "汽車台",
+      "tokens": 73482,
+      "records": 3428,
+      "hits": {
+        "verb_aspect": 9,
+        "verb_delimitative": 4,
+        "verb_object": 5,
+        "degree_adjective": 2,
+        "classifier_noun": 38,
+        "discourse_tag": 4,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 21,
+      "name": "音樂台",
+      "tokens": 79139,
+      "records": 5610,
+      "hits": {
+        "verb_aspect": 21,
+        "verb_delimitative": 3,
+        "verb_object": 3,
+        "degree_adjective": 36,
+        "classifier_noun": 79,
+        "discourse_tag": 1,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2020,
+      "board": 22,
+      "name": "硬件台",
+      "tokens": 107697,
+      "records": 4935,
+      "hits": {
+        "verb_aspect": 28,
+        "verb_delimitative": 12,
+        "verb_object": 12,
+        "degree_adjective": 4,
+        "classifier_noun": 194,
+        "discourse_tag": 6,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 23,
+      "name": "攝影台",
+      "tokens": 28080,
+      "records": 1063,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 2,
+        "verb_object": 3,
+        "degree_adjective": 2,
+        "classifier_noun": 24,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 24,
+      "name": "玩具台",
+      "tokens": 78385,
+      "records": 3787,
+      "hits": {
+        "verb_aspect": 11,
+        "verb_delimitative": 7,
+        "verb_object": 4,
+        "degree_adjective": 10,
+        "classifier_noun": 64,
+        "discourse_tag": 3,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 25,
+      "name": "寵物台",
+      "tokens": 48917,
+      "records": 2124,
+      "hits": {
+        "verb_aspect": 8,
+        "verb_delimitative": 3,
+        "verb_object": 3,
+        "degree_adjective": 1,
+        "classifier_noun": 17,
+        "discourse_tag": 3,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 26,
+      "name": "軟件台",
+      "tokens": 12366,
+      "records": 376,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 2,
+        "verb_object": 4,
+        "degree_adjective": 1,
+        "classifier_noun": 48,
+        "discourse_tag": 3,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2020,
+      "board": 27,
+      "name": "活動台",
+      "tokens": 3448,
+      "records": 218,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 1,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 10,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 28,
+      "name": "站務台",
+      "tokens": 35150,
+      "records": 1228,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 43,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 30,
+      "name": "感情台",
+      "tokens": 634858,
+      "records": 35183,
+      "hits": {
+        "verb_aspect": 169,
+        "verb_delimitative": 34,
+        "verb_object": 123,
+        "degree_adjective": 121,
+        "classifier_noun": 328,
+        "discourse_tag": 19,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2020,
+      "board": 31,
+      "name": "創意台",
+      "tokens": 120118,
+      "records": 6104,
+      "hits": {
+        "verb_aspect": 12,
+        "verb_delimitative": 2,
+        "verb_object": 15,
+        "degree_adjective": 8,
+        "classifier_noun": 78,
+        "discourse_tag": 6,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2020,
+      "board": 32,
+      "name": "Board 32",
+      "tokens": 15,
+      "records": 1,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 33,
+      "name": "政事台",
+      "tokens": 185507,
+      "records": 6214,
+      "hits": {
+        "verb_aspect": 25,
+        "verb_delimitative": 5,
+        "verb_object": 26,
+        "degree_adjective": 3,
+        "classifier_noun": 153,
+        "discourse_tag": 6,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2020,
+      "board": 34,
+      "name": "直播台",
+      "tokens": 2995,
+      "records": 25,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 35,
+      "name": "電訊台",
+      "tokens": 22808,
+      "records": 1409,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 1,
+        "verb_object": 2,
+        "degree_adjective": 0,
+        "classifier_noun": 20,
+        "discourse_tag": 0,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2020,
+      "board": 36,
+      "name": "健康台",
+      "tokens": 67996,
+      "records": 2757,
+      "hits": {
+        "verb_aspect": 33,
+        "verb_delimitative": 13,
+        "verb_object": 3,
+        "degree_adjective": 2,
+        "classifier_noun": 41,
+        "discourse_tag": 2,
+        "light_verb": 2
+      }
+    },
+    {
+      "year": 2020,
+      "board": 37,
+      "name": "房屋台",
+      "tokens": 195055,
+      "records": 7795,
+      "hits": {
+        "verb_aspect": 13,
+        "verb_delimitative": 7,
+        "verb_object": 7,
+        "degree_adjective": 8,
+        "classifier_noun": 92,
+        "discourse_tag": 7,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2020,
+      "board": 38,
+      "name": "Board 38",
+      "tokens": 114977,
+      "records": 3735,
+      "hits": {
+        "verb_aspect": 19,
+        "verb_delimitative": 9,
+        "verb_object": 5,
+        "degree_adjective": 6,
+        "classifier_noun": 89,
+        "discourse_tag": 4,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2021,
+      "board": 1,
+      "name": "吹水台",
+      "tokens": 243679,
+      "records": 11261,
+      "hits": {
+        "verb_aspect": 40,
+        "verb_delimitative": 5,
+        "verb_object": 11,
+        "degree_adjective": 19,
+        "classifier_noun": 202,
+        "discourse_tag": 11,
+        "light_verb": 10
+      }
+    },
+    {
+      "year": 2021,
+      "board": 4,
+      "name": "手機台",
+      "tokens": 193266,
+      "records": 11419,
+      "hits": {
+        "verb_aspect": 55,
+        "verb_delimitative": 10,
+        "verb_object": 20,
+        "degree_adjective": 14,
+        "classifier_noun": 261,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 5,
+      "name": "時事台",
+      "tokens": 2051928,
+      "records": 79826,
+      "hits": {
+        "verb_aspect": 166,
+        "verb_delimitative": 44,
+        "verb_object": 102,
+        "degree_adjective": 48,
+        "classifier_noun": 861,
+        "discourse_tag": 73,
+        "light_verb": 52
+      }
+    },
+    {
+      "year": 2021,
+      "board": 6,
+      "name": "體育台",
+      "tokens": 1009704,
+      "records": 78797,
+      "hits": {
+        "verb_aspect": 156,
+        "verb_delimitative": 19,
+        "verb_object": 59,
+        "degree_adjective": 94,
+        "classifier_noun": 419,
+        "discourse_tag": 20,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2021,
+      "board": 7,
+      "name": "娛樂台",
+      "tokens": 654288,
+      "records": 29891,
+      "hits": {
+        "verb_aspect": 122,
+        "verb_delimitative": 32,
+        "verb_object": 82,
+        "degree_adjective": 52,
+        "classifier_noun": 610,
+        "discourse_tag": 31,
+        "light_verb": 12
+      }
+    },
+    {
+      "year": 2021,
+      "board": 8,
+      "name": "動漫台",
+      "tokens": 362832,
+      "records": 24545,
+      "hits": {
+        "verb_aspect": 73,
+        "verb_delimitative": 9,
+        "verb_object": 21,
+        "degree_adjective": 36,
+        "classifier_noun": 246,
+        "discourse_tag": 11,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2021,
+      "board": 9,
+      "name": "Board 9",
+      "tokens": 328489,
+      "records": 19557,
+      "hits": {
+        "verb_aspect": 45,
+        "verb_delimitative": 4,
+        "verb_object": 27,
+        "degree_adjective": 7,
+        "classifier_noun": 363,
+        "discourse_tag": 14,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 10,
+      "name": "遊戲台",
+      "tokens": 339299,
+      "records": 18432,
+      "hits": {
+        "verb_aspect": 81,
+        "verb_delimitative": 10,
+        "verb_object": 15,
+        "degree_adjective": 12,
+        "classifier_noun": 586,
+        "discourse_tag": 13,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 11,
+      "name": "影視台",
+      "tokens": 613875,
+      "records": 35867,
+      "hits": {
+        "verb_aspect": 125,
+        "verb_delimitative": 12,
+        "verb_object": 47,
+        "degree_adjective": 123,
+        "classifier_noun": 489,
+        "discourse_tag": 14,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 12,
+      "name": "講故台",
+      "tokens": 683489,
+      "records": 5107,
+      "hits": {
+        "verb_aspect": 13,
+        "verb_delimitative": 3,
+        "verb_object": 3,
+        "degree_adjective": 13,
+        "classifier_noun": 44,
+        "discourse_tag": 10,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 13,
+      "name": "潮流台",
+      "tokens": 79854,
+      "records": 4702,
+      "hits": {
+        "verb_aspect": 13,
+        "verb_delimitative": 3,
+        "verb_object": 6,
+        "degree_adjective": 25,
+        "classifier_noun": 84,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 14,
+      "name": "上班台",
+      "tokens": 234246,
+      "records": 10518,
+      "hits": {
+        "verb_aspect": 52,
+        "verb_delimitative": 13,
+        "verb_object": 26,
+        "degree_adjective": 17,
+        "classifier_noun": 254,
+        "discourse_tag": 9,
+        "light_verb": 6
+      }
+    },
+    {
+      "year": 2021,
+      "board": 15,
+      "name": "財經台",
+      "tokens": 668109,
+      "records": 43081,
+      "hits": {
+        "verb_aspect": 162,
+        "verb_delimitative": 25,
+        "verb_object": 45,
+        "degree_adjective": 17,
+        "classifier_noun": 466,
+        "discourse_tag": 20,
+        "light_verb": 6
+      }
+    },
+    {
+      "year": 2021,
+      "board": 16,
+      "name": "飲食台",
+      "tokens": 138396,
+      "records": 8179,
+      "hits": {
+        "verb_aspect": 10,
+        "verb_delimitative": 4,
+        "verb_object": 6,
+        "degree_adjective": 9,
+        "classifier_noun": 70,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 17,
+      "name": "旅遊台",
+      "tokens": 41361,
+      "records": 1924,
+      "hits": {
+        "verb_aspect": 23,
+        "verb_delimitative": 2,
+        "verb_object": 4,
+        "degree_adjective": 3,
+        "classifier_noun": 44,
+        "discourse_tag": 3,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 18,
+      "name": "學術台",
+      "tokens": 279171,
+      "records": 6881,
+      "hits": {
+        "verb_aspect": 32,
+        "verb_delimitative": 13,
+        "verb_object": 12,
+        "degree_adjective": 6,
+        "classifier_noun": 143,
+        "discourse_tag": 12,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 19,
+      "name": "校園台",
+      "tokens": 153146,
+      "records": 6039,
+      "hits": {
+        "verb_aspect": 46,
+        "verb_delimitative": 7,
+        "verb_object": 22,
+        "degree_adjective": 5,
+        "classifier_noun": 189,
+        "discourse_tag": 2,
+        "light_verb": 8
+      }
+    },
+    {
+      "year": 2021,
+      "board": 20,
+      "name": "汽車台",
+      "tokens": 91873,
+      "records": 4150,
+      "hits": {
+        "verb_aspect": 28,
+        "verb_delimitative": 2,
+        "verb_object": 6,
+        "degree_adjective": 4,
+        "classifier_noun": 45,
+        "discourse_tag": 4,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 21,
+      "name": "音樂台",
+      "tokens": 265138,
+      "records": 13286,
+      "hits": {
+        "verb_aspect": 65,
+        "verb_delimitative": 12,
+        "verb_object": 15,
+        "degree_adjective": 76,
+        "classifier_noun": 207,
+        "discourse_tag": 6,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 22,
+      "name": "硬件台",
+      "tokens": 111822,
+      "records": 3506,
+      "hits": {
+        "verb_aspect": 9,
+        "verb_delimitative": 9,
+        "verb_object": 4,
+        "degree_adjective": 2,
+        "classifier_noun": 105,
+        "discourse_tag": 9,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 23,
+      "name": "攝影台",
+      "tokens": 12580,
+      "records": 588,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 3,
+        "verb_object": 0,
+        "degree_adjective": 4,
+        "classifier_noun": 13,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 24,
+      "name": "玩具台",
+      "tokens": 71548,
+      "records": 4389,
+      "hits": {
+        "verb_aspect": 13,
+        "verb_delimitative": 2,
+        "verb_object": 5,
+        "degree_adjective": 4,
+        "classifier_noun": 53,
+        "discourse_tag": 5,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 25,
+      "name": "寵物台",
+      "tokens": 11680,
+      "records": 469,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 1,
+        "verb_object": 2,
+        "degree_adjective": 1,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 26,
+      "name": "軟件台",
+      "tokens": 12312,
+      "records": 454,
+      "hits": {
+        "verb_aspect": 7,
+        "verb_delimitative": 5,
+        "verb_object": 3,
+        "degree_adjective": 1,
+        "classifier_noun": 82,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 27,
+      "name": "活動台",
+      "tokens": 2355,
+      "records": 146,
+      "hits": {
+        "verb_aspect": 2,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 6,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 28,
+      "name": "站務台",
+      "tokens": 31889,
+      "records": 1555,
+      "hits": {
+        "verb_aspect": 12,
+        "verb_delimitative": 2,
+        "verb_object": 12,
+        "degree_adjective": 0,
+        "classifier_noun": 65,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 30,
+      "name": "感情台",
+      "tokens": 602275,
+      "records": 32932,
+      "hits": {
+        "verb_aspect": 107,
+        "verb_delimitative": 26,
+        "verb_object": 74,
+        "degree_adjective": 70,
+        "classifier_noun": 299,
+        "discourse_tag": 13,
+        "light_verb": 4
+      }
+    },
+    {
+      "year": 2021,
+      "board": 31,
+      "name": "創意台",
+      "tokens": 113727,
+      "records": 7279,
+      "hits": {
+        "verb_aspect": 9,
+        "verb_delimitative": 5,
+        "verb_object": 9,
+        "degree_adjective": 18,
+        "classifier_noun": 75,
+        "discourse_tag": 4,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 33,
+      "name": "政事台",
+      "tokens": 39802,
+      "records": 1141,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 1,
+        "classifier_noun": 16,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 34,
+      "name": "直播台",
+      "tokens": 5835,
+      "records": 175,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 35,
+      "name": "電訊台",
+      "tokens": 57193,
+      "records": 674,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 14,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2021,
+      "board": 36,
+      "name": "健康台",
+      "tokens": 204086,
+      "records": 7608,
+      "hits": {
+        "verb_aspect": 75,
+        "verb_delimitative": 20,
+        "verb_object": 15,
+        "degree_adjective": 20,
+        "classifier_noun": 130,
+        "discourse_tag": 13,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2021,
+      "board": 37,
+      "name": "房屋台",
+      "tokens": 198260,
+      "records": 7762,
+      "hits": {
+        "verb_aspect": 31,
+        "verb_delimitative": 11,
+        "verb_object": 14,
+        "degree_adjective": 7,
+        "classifier_noun": 90,
+        "discourse_tag": 9,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2021,
+      "board": 38,
+      "name": "Board 38",
+      "tokens": 110259,
+      "records": 4174,
+      "hits": {
+        "verb_aspect": 30,
+        "verb_delimitative": 7,
+        "verb_object": 18,
+        "degree_adjective": 10,
+        "classifier_noun": 126,
+        "discourse_tag": 5,
+        "light_verb": 3
+      }
+    },
+    {
+      "year": 2022,
+      "board": 1,
+      "name": "吹水台",
+      "tokens": 11447,
+      "records": 433,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 1,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 7,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 4,
+      "name": "手機台",
+      "tokens": 4581,
+      "records": 275,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 2,
+        "degree_adjective": 2,
+        "classifier_noun": 21,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 5,
+      "name": "時事台",
+      "tokens": 171886,
+      "records": 4945,
+      "hits": {
+        "verb_aspect": 11,
+        "verb_delimitative": 6,
+        "verb_object": 10,
+        "degree_adjective": 3,
+        "classifier_noun": 80,
+        "discourse_tag": 4,
+        "light_verb": 5
+      }
+    },
+    {
+      "year": 2022,
+      "board": 6,
+      "name": "體育台",
+      "tokens": 21732,
+      "records": 1064,
+      "hits": {
+        "verb_aspect": 8,
+        "verb_delimitative": 1,
+        "verb_object": 6,
+        "degree_adjective": 1,
+        "classifier_noun": 25,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 7,
+      "name": "娛樂台",
+      "tokens": 46551,
+      "records": 2310,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 2,
+        "verb_object": 10,
+        "degree_adjective": 2,
+        "classifier_noun": 74,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 8,
+      "name": "動漫台",
+      "tokens": 13491,
+      "records": 733,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 3,
+        "classifier_noun": 3,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 9,
+      "name": "Board 9",
+      "tokens": 10391,
+      "records": 738,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 6,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 10,
+      "name": "遊戲台",
+      "tokens": 40744,
+      "records": 2642,
+      "hits": {
+        "verb_aspect": 16,
+        "verb_delimitative": 1,
+        "verb_object": 6,
+        "degree_adjective": 5,
+        "classifier_noun": 79,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 11,
+      "name": "影視台",
+      "tokens": 28506,
+      "records": 2551,
+      "hits": {
+        "verb_aspect": 5,
+        "verb_delimitative": 1,
+        "verb_object": 4,
+        "degree_adjective": 4,
+        "classifier_noun": 37,
+        "discourse_tag": 2,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2022,
+      "board": 12,
+      "name": "講故台",
+      "tokens": 24222,
+      "records": 40,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 13,
+      "name": "潮流台",
+      "tokens": 3652,
+      "records": 133,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 4,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 14,
+      "name": "上班台",
+      "tokens": 2958,
+      "records": 194,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 15,
+      "name": "財經台",
+      "tokens": 46559,
+      "records": 2802,
+      "hits": {
+        "verb_aspect": 7,
+        "verb_delimitative": 2,
+        "verb_object": 3,
+        "degree_adjective": 3,
+        "classifier_noun": 30,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 16,
+      "name": "飲食台",
+      "tokens": 4138,
+      "records": 229,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 3,
+        "discourse_tag": 1,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 17,
+      "name": "旅遊台",
+      "tokens": 210,
+      "records": 4,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 18,
+      "name": "學術台",
+      "tokens": 19187,
+      "records": 756,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 20,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 19,
+      "name": "校園台",
+      "tokens": 9369,
+      "records": 434,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 17,
+        "discourse_tag": 2,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 20,
+      "name": "汽車台",
+      "tokens": 19864,
+      "records": 945,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 1,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 21,
+      "name": "音樂台",
+      "tokens": 20255,
+      "records": 2556,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 1,
+        "verb_object": 3,
+        "degree_adjective": 7,
+        "classifier_noun": 23,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 22,
+      "name": "硬件台",
+      "tokens": 146,
+      "records": 8,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 23,
+      "name": "攝影台",
+      "tokens": 470,
+      "records": 4,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 24,
+      "name": "玩具台",
+      "tokens": 101,
+      "records": 5,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 25,
+      "name": "寵物台",
+      "tokens": 280,
+      "records": 14,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 26,
+      "name": "軟件台",
+      "tokens": 11017,
+      "records": 207,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 2,
+        "verb_object": 3,
+        "degree_adjective": 2,
+        "classifier_noun": 34,
+        "discourse_tag": 0,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2022,
+      "board": 27,
+      "name": "活動台",
+      "tokens": 807,
+      "records": 43,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 28,
+      "name": "站務台",
+      "tokens": 9,
+      "records": 1,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 30,
+      "name": "感情台",
+      "tokens": 15299,
+      "records": 544,
+      "hits": {
+        "verb_aspect": 4,
+        "verb_delimitative": 0,
+        "verb_object": 1,
+        "degree_adjective": 1,
+        "classifier_noun": 4,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 31,
+      "name": "創意台",
+      "tokens": 6571,
+      "records": 202,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 1
+      }
+    },
+    {
+      "year": 2022,
+      "board": 33,
+      "name": "政事台",
+      "tokens": 471,
+      "records": 3,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 0,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 35,
+      "name": "電訊台",
+      "tokens": 638,
+      "records": 1,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 1,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 36,
+      "name": "健康台",
+      "tokens": 994,
+      "records": 49,
+      "hits": {
+        "verb_aspect": 1,
+        "verb_delimitative": 1,
+        "verb_object": 1,
+        "degree_adjective": 0,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 37,
+      "name": "房屋台",
+      "tokens": 3176,
+      "records": 193,
+      "hits": {
+        "verb_aspect": 0,
+        "verb_delimitative": 0,
+        "verb_object": 0,
+        "degree_adjective": 0,
+        "classifier_noun": 2,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    },
+    {
+      "year": 2022,
+      "board": 38,
+      "name": "Board 38",
+      "tokens": 21002,
+      "records": 653,
+      "hits": {
+        "verb_aspect": 3,
+        "verb_delimitative": 2,
+        "verb_object": 4,
+        "degree_adjective": 1,
+        "classifier_noun": 18,
+        "discourse_tag": 0,
+        "light_verb": 0
+      }
+    }
+  ],
+  "fixed_board_weights": {
+    "1": 2705206,
+    "5": 13784632,
+    "6": 5237729,
+    "7": 1761203,
+    "9": 1832623,
+    "10": 2103491,
+    "11": 2076941,
+    "12": 3294462,
+    "18": 1435066,
+    "21": 1027864,
+    "30": 3491913
+  },
+  "fixed_board_per10k": {
+    "verb_aspect": {
+      "2016": 1.0248720786782823,
+      "2017": 1.1352842162594476,
+      "2018": 1.0965417881672734,
+      "2019": 1.2280865126770821,
+      "2020": 1.4975164210033203,
+      "2021": 1.2831897936586747,
+      "2022": 1.6002785847764733
+    },
+    "verb_delimitative": {
+      "2016": 0.30433232405922667,
+      "2017": 0.2797694166867905,
+      "2018": 0.214429902152244,
+      "2019": 0.26913516883076755,
+      "2020": 0.30356850804719443,
+      "2021": 0.242381235845599,
+      "2022": 0.3120987371850272
+    },
+    "verb_object": {
+      "2016": 0.427208435693474,
+      "2017": 0.7346682944297875,
+      "2018": 0.6333996487119777,
+      "2019": 0.6142183195732898,
+      "2020": 0.7487985827194635,
+      "2021": 0.5935578816998659,
+      "2022": 0.9766012498872012
+    },
+    "degree_adjective": {
+      "2016": 0.5800346414920206,
+      "2017": 0.6912006795865667,
+      "2018": 0.6336732869438575,
+      "2019": 0.4778189346358705,
+      "2020": 0.7366685820981017,
+      "2021": 0.6411571243716769,
+      "2022": 0.43619718401478685
+    },
+    "classifier_noun": {
+      "2016": 5.233236747708973,
+      "2017": 6.058701397685406,
+      "2018": 5.373762134533795,
+      "2019": 5.257085561601413,
+      "2020": 6.050032659229611,
+      "2021": 5.841856291450933,
+      "2022": 7.374140842709028
+    },
+    "discourse_tag": {
+      "2016": 0.5748361820593441,
+      "2017": 0.5037588659535602,
+      "2018": 0.3622997784253462,
+      "2019": 0.3769256775185404,
+      "2020": 0.287428927530613,
+      "2021": 0.3133586949544898,
+      "2022": 0.24305811106080824
+    },
+    "light_verb": {
+      "2016": 0.13773105888267684,
+      "2017": 0.07458823587345144,
+      "2018": 0.06389488414734837,
+      "2019": 0.07013615279508832,
+      "2020": 0.08632484664124085,
+      "2021": 0.1458526532387769,
+      "2022": 0.12227813677503428
+    }
+  },
+  "codemix_reference_only": {
+    "lihkg": {
+      "lines": 710228,
+      "latin_lines": 42590,
+      "n_keys": 1770
+    },
+    "hk_youtube_ocr": {
+      "lines": 296008,
+      "latin_lines": 7456,
+      "n_keys": 365
+    },
+    "yt_asr": {
+      "lines": 101233,
+      "latin_lines": 11462,
+      "n_keys": 1077
+    },
+    "emilia": {
+      "lines": 193996,
+      "latin_lines": 34771,
+      "n_keys": 2161
+    }
+  },
+  "parameters": {
+    "rate_scale": 10000,
+    "minimum_hits": 35,
+    "minimum_nonzero_years": 4,
+    "stable_span_fraction": 0.25,
+    "fdr": 0.05,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 17427,
+    "ci_level": 0.95,
+    "continuity_correction": 0.5,
+    "window_mib": 12,
+    "block_stride": 5,
+    "max_body_chars": 32000,
+    "minimum_common_board_tokens": 10000
+  }
+}

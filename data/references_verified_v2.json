@@ -1,0 +1,798 @@
+{
+  "chan_2008_lingua": {
+    "query": "Code-switching, word order and the lexical/functional category distinction",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W1994079029",
+        "title": "Code-switching, word order and the lexical/functional category distinction",
+        "year": 2007,
+        "authors": [
+          "Brian Hok-Shing Chan"
+        ],
+        "venue": "Lingua",
+        "doi": "https://doi.org/10.1016/j.lingua.2007.05.004",
+        "cited_by_count": 122
+      },
+      {
+        "id": "https://openalex.org/W7215342047",
+        "title": "Lexical and Functional Categories in Intra-sentential Code-switching: A Minimalist Explanation",
+        "year": 2021,
+        "authors": [
+          "Nazir Ahmed Malik",
+          "Muhammad Ajmal Khurshid",
+          "Sabir Hussain Shah"
+        ],
+        "venue": "Kashmir Journal of Language Research",
+        "doi": null,
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W3159437433",
+        "title": "OV and VO variation in code-switching",
+        "year": 2021,
+        "authors": [
+          "Ji Young Shim"
+        ],
+        "venue": "OAPEN (The OAPEN Foundation)",
+        "doi": "https://doi.org/10.17169/refubium-29904",
+        "cited_by_count": 6
+      }
+    ]
+  },
+  "chan_2021_translanguaging": {
+    "query": "Translanguaging or code-switching Reassessing mixing of English in Hong Kong Cantonese",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W3137086190",
+        "title": "Translanguaging or code-switching? Reassessing mixing of English in Hong Kong Cantonese",
+        "year": 2021,
+        "authors": [
+          "Brian Hok-Shing Chan"
+        ],
+        "venue": "Chinese Language and Discourse An International and Interdisciplinary Journal",
+        "doi": "https://doi.org/10.1075/cld.20003.cha",
+        "cited_by_count": 19
+      },
+      {
+        "id": "https://openalex.org/W7212166744",
+        "title": "“This is how we talk”: Code-switching, language fluency, and cultural identity among Cantonese–English bilinguals",
+        "year": 2026,
+        "authors": [
+          "Ariel Shuk-ling Chan"
+        ],
+        "venue": "International Journal of Bilingualism",
+        "doi": "https://doi.org/10.1177/13670069261473115",
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W4296048802",
+        "title": "Translanguaging practices of Macau junior-one students in a remedial class",
+        "year": 2022,
+        "authors": [
+          "Brian Hok-Shing Chan",
+          "Chris Ion-Pang Chou"
+        ],
+        "venue": "Asian-Pacific Journal of Second and Foreign Language Education",
+        "doi": "https://doi.org/10.1186/s40862-022-00164-3",
+        "cited_by_count": 6
+      }
+    ]
+  },
+  "luke_1998_cantonese": {
+    "query": "Why two languages might be better than one Motivations of language mixing in Hong Kong",
+    "status": "ok",
+    "verified_pages": "145–160",
+    "verified_source": "https://api.crossref.org/works/10.1515/9789882201958-007",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2287526685",
+        "title": "5 Why Two Languages Might Be Better Than One: Motivations of Language Mixing in Hong Kong",
+        "year": 1998,
+        "authors": [
+          "Kang Kwong Luke"
+        ],
+        "venue": "Hong Kong University Press eBooks",
+        "doi": "https://doi.org/10.1515/9789882201958-007",
+        "cited_by_count": 59
+      },
+      {
+        "id": "https://openalex.org/W1490914377",
+        "title": "Implementing Hong Kong English into Hong Kong language curriculum",
+        "year": 2010,
+        "authors": [
+          "Joanna Long-Lam Kwan"
+        ],
+        "venue": "ERA",
+        "doi": null,
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W2133669514",
+        "title": "The sociolinguistics of Hong Kong and the space for Hong Kong English",
+        "year": 2000,
+        "authors": [
+          "Kingsley Bolton"
+        ],
+        "venue": "World Englishes",
+        "doi": "https://doi.org/10.1111/1467-971x.00179",
+        "cited_by_count": 175
+      }
+    ]
+  },
+  "li_2000_cantonese_english": {
+    "query": "Cantonese-English code-switching research in Hong Kong: a Y2K review",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2161490380",
+        "title": "Cantonese‐English code‐switching research in Hong Kong: a Y2K review",
+        "year": 2000,
+        "authors": [
+          "David C. S. Li"
+        ],
+        "venue": "World Englishes",
+        "doi": "https://doi.org/10.1111/1467-971x.00181",
+        "cited_by_count": 175
+      },
+      {
+        "id": "https://openalex.org/W4280637840",
+        "title": "Constructional Borrowing From English in Hong Kong Cantonese",
+        "year": 2022,
+        "authors": [
+          "Brian Hok-Shing Chan"
+        ],
+        "venue": "Frontiers in Communication",
+        "doi": "https://doi.org/10.3389/fcomm.2022.796372",
+        "cited_by_count": 16
+      },
+      {
+        "id": "https://openalex.org/W4414892107",
+        "title": "Humour and code switching: a morphosyntactic analysis of the Cantonese stand-up comedy in Hong Kong",
+        "year": 2025,
+        "authors": [
+          "Jesse W. C. Yip"
+        ],
+        "venue": "European Journal of Humour Research",
+        "doi": "https://doi.org/10.7592/ejhr.2025.13.2.1088",
+        "cited_by_count": 0
+      }
+    ]
+  },
+  "li_2002_cantonese_english": {
+    "query": "Phonetic transfers, loan blends, and code-switching Cantonese English",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W3004282390",
+        "title": "Didn't hear that coming: Effects of withholding phonetic cues to code-switching",
+        "year": 2020,
+        "authors": [
+          "Alice Shen",
+          "Susanne Gahl",
+          "Keith A. Johnson"
+        ],
+        "venue": "Bilingualism Language and Cognition",
+        "doi": "https://doi.org/10.1017/s1366728919000877",
+        "cited_by_count": 30
+      },
+      {
+        "id": "https://openalex.org/W7110628954",
+        "title": "Chinese-English and Malay-English code-switching in YouTube comments / Chan Jin Yang",
+        "year": 2023,
+        "authors": [
+          "Chan , Jin Yang"
+        ],
+        "venue": "University of Malaya Students Repository",
+        "doi": null,
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W2338245678",
+        "title": "Facilitation of transference: The case of monosyllabic salience in Hong Kong Cantonese",
+        "year": 2016,
+        "authors": [
+          "David C. S. Li",
+          "Cathy S. P. Wong",
+          "Wai Mun Leung",
+          "Tak‐sum Wong"
+        ],
+        "venue": "Linguistics",
+        "doi": "https://doi.org/10.1515/ling-2015-0037",
+        "cited_by_count": 26
+      }
+    ]
+  },
+  "chan_2003_book": {
+    "query": "Aspects of the Syntax, the Pragmatics, and the Production of Code-Switching Cantonese and English",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W1966615716",
+        "title": "ASPECTS OF THE SYNTAX, THE PRAGMATICS, AND THE PRODUCTION OF CODE-SWITCHING: CANTONESE AND ENGLISH",
+        "year": 2005,
+        "authors": [
+          "Jan Bernsten"
+        ],
+        "venue": "Studies in Second Language Acquisition",
+        "doi": "https://doi.org/10.1017/s0272263105270201",
+        "cited_by_count": 2
+      },
+      {
+        "id": "https://openalex.org/W626701637",
+        "title": "Aspects of the syntax, the pragmatics, and the production of code-switching : Cantonese and English",
+        "year": 2003,
+        "authors": [
+          "Hok-Shing Chan Brian"
+        ],
+        "venue": "Peter Lang eBooks",
+        "doi": null,
+        "cited_by_count": 9
+      },
+      {
+        "id": "https://openalex.org/W2094038318",
+        "title": "Review of Chan (2003): Aspects of the Syntax, the Pragmatics, and the Production of Code-Switching. Cantonese and English",
+        "year": 2004,
+        "authors": [
+          "David C. S. Li"
+        ],
+        "venue": "English World-Wide A Journal of Varieties of English",
+        "doi": "https://doi.org/10.1075/eww.25.2.12li",
+        "cited_by_count": 0
+      }
+    ]
+  },
+  "lee_leung_2012": {
+    "query": "Twelve years after Bilingualism Cantonese English Hong Kong",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2512718083",
+        "title": "Cantonese and Putonghua in Hong Kong",
+        "year": 2014,
+        "authors": [
+          "Isabella Valentini"
+        ],
+        "venue": null,
+        "doi": "https://doi.org/10.17169/refubium-19085",
+        "cited_by_count": 3
+      },
+      {
+        "id": "https://openalex.org/W2233863998",
+        "title": "The International Corpus of English in Hong Kong",
+        "year": 1996,
+        "authors": [
+          "Philip Bolt",
+          "Kingsley Bolton"
+        ],
+        "venue": "Oxford University Press eBooks",
+        "doi": "https://doi.org/10.1093/oso/9780198235828.003.0014",
+        "cited_by_count": 38
+      },
+      {
+        "id": "https://openalex.org/W4317395876",
+        "title": "Invented spelling in English and pinyin in multilingual L1 and L2 Cantonese Chinese speaking children in Hong Kong",
+        "year": 2023,
+        "authors": [
+          "Yanling Zhou",
+          "Catherine Alexandra McBride"
+        ],
+        "venue": "Frontiers in Psychology",
+        "doi": "https://doi.org/10.3389/fpsyg.2022.1039461",
+        "cited_by_count": 9
+      }
+    ]
+  },
+  "gonzales_tsang_2023": {
+    "query": "Sociolinguistics of Code-switching in Hong Kong Digital Landscape WhatsApp",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W4382069361",
+        "title": "The Sociolinguistics of Code-Switching in Hong Kong's Digital Landscape: A Mixed-Methods Exploration of Cantonese-English Alternation Patterns on WhatsApp",
+        "year": 2023,
+        "authors": [
+          "Wilkinson Daniel Wong Gonzales",
+          "Yuen Man Tsang"
+        ],
+        "venue": "Journal of English and Applied Linguistics",
+        "doi": "https://doi.org/10.59588/2961-3094.1041",
+        "cited_by_count": 8
+      },
+      {
+        "id": "https://openalex.org/W7114893968",
+        "title": "DIGITAL IDENTITIES AND GENDERED CODE-SWITCHING: A CORPUS-BASED SOCIOLINGUISTIC STUDY OF ONLINE LANGUAGE PRACTICES IN PAKISTAN",
+        "year": 2025,
+        "authors": [
+          "Atika Anwaar",
+          "Hafiz Ahmad Bilal",
+          "Ijaz Asghar",
+          "Naveed Nawaz Ahmad"
+        ],
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "doi": "https://doi.org/10.5281/zenodo.17894517",
+        "cited_by_count": 2
+      },
+      {
+        "id": "https://openalex.org/W4319232495",
+        "title": "Code-Mixing and Code-Switching in Cameroon Social Media",
+        "year": 2023,
+        "authors": [
+          "Camilla Arundie Tabe"
+        ],
+        "venue": "International Journal of Linguistics and Translation Studies",
+        "doi": "https://doi.org/10.36892/ijlts.v4i1.279",
+        "cited_by_count": 17
+      }
+    ]
+  },
+  "johnson_2020_spice": {
+    "query": "SpiCE Open-Access Corpus of Conversational Bilingual Speech",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W3032201847",
+        "title": "SpiCE: A New Open-Access Corpus of Conversational Bilingual Speech in Cantonese and English.",
+        "year": 2020,
+        "authors": [
+          "Khia A. Johnson",
+          "Molly Babel",
+          "Ivan Fong",
+          "Nancy Yiu"
+        ],
+        "venue": "Language Resources and Evaluation",
+        "doi": null,
+        "cited_by_count": 16
+      },
+      {
+        "id": "https://openalex.org/W3197561150",
+        "title": "Sound Change in Spontaneous Bilingual Speech: A Corpus Study on the Cantonese n-l Merger in Cantonese-English Bilinguals",
+        "year": 2021,
+        "authors": [
+          "Rachel Soo",
+          "Khia A. Johnson",
+          "Molly Babel"
+        ],
+        "venue": "Interspeech (USB)",
+        "doi": "https://doi.org/10.21437/interspeech.2021-1754",
+        "cited_by_count": 6
+      },
+      {
+        "id": "https://openalex.org/W3196648782",
+        "title": "Leveraging the Uniformity Framework to Examine Crosslinguistic Similarity for Long-Lag Stops in Spontaneous Cantonese-English Bilingual Speech",
+        "year": 2021,
+        "authors": [
+          "Khia A. Johnson"
+        ],
+        "venue": "Interspeech (USB)",
+        "doi": "https://doi.org/10.21437/interspeech.2021-1780",
+        "cited_by_count": 4
+      }
+    ]
+  },
+  "xiang_2024_lihkg": {
+    "query": "Hong Kong LIHKG Cantonese multilingual code-switching",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W4402683473",
+        "title": "Cantonese Natural Language Processing in the Transformers Era",
+        "year": 2024,
+        "authors": [
+          "Rong Xiang",
+          "Ming Liao",
+          "Jing Li"
+        ],
+        "venue": "SIGHAN Workshop on Chinese Language Processing (SIGHAN)",
+        "doi": "https://doi.org/10.18653/v1/2024.sighan-1.8",
+        "cited_by_count": 5
+      },
+      {
+        "id": "https://openalex.org/W4399464853",
+        "title": "Cantonese natural language processing in the transformers era: a survey and current challenges",
+        "year": 2024,
+        "authors": [
+          "Rong Xiang",
+          "Emmanuele Chersoni",
+          "Yixia Li",
+          "Jing Li",
+          "Chu‐Ren Huang",
+          "Yushan Pan"
+        ],
+        "venue": "Language Resources and Evaluation",
+        "doi": "https://doi.org/10.1007/s10579-024-09744-w",
+        "cited_by_count": 24
+      },
+      {
+        "id": "https://openalex.org/W7162436638",
+        "title": "Negotiating “Glocal” Identity Through Cantonese–English Translanguaging: A Qualitative Study of Hong Kong Youth’s Instagram Posts in Leisure and Academic Contexts",
+        "year": 2026,
+        "authors": [
+          "Qiu Zikai"
+        ],
+        "venue": "International Journal of Language and Linguistics",
+        "doi": "https://doi.org/10.11648/j.ijll.20261403.11",
+        "cited_by_count": 0
+      }
+    ]
+  },
+  "myers_scotton_1993": {
+    "query": "Duelling Languages Grammatical Structure in Codeswitching",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W4388122583",
+        "title": "Duelling Languages: Grammatical Structure in Codeswitching",
+        "year": 1993,
+        "authors": [
+          "Carol Myers‐Scotton"
+        ],
+        "venue": null,
+        "doi": "https://doi.org/10.1093/oso/9780198240594.001.0001",
+        "cited_by_count": 2168
+      },
+      {
+        "id": "https://openalex.org/W1767292398",
+        "title": "Duelling Languages: Grammatical Structure in Codeswitching",
+        "year": 1998,
+        "authors": [
+          "Nanda Poulisse"
+        ],
+        "venue": "International Journal of Bilingualism",
+        "doi": "https://doi.org/10.1177/136700699800200308",
+        "cited_by_count": 139
+      },
+      {
+        "id": "https://openalex.org/W1946642269",
+        "title": "Duelling Languages: Grammatical Structure in Codeswitching",
+        "year": 1995,
+        "authors": [
+          "Ellen Contini–Morava"
+        ],
+        "venue": "Journal of Linguistic Anthropology",
+        "doi": "https://doi.org/10.1525/jlin.1995.5.2.246",
+        "cited_by_count": 4
+      }
+    ]
+  },
+  "poplack_1980": {
+    "query": "Sometimes I'll start a sentence in Spanish Y TERMINO EN ESPANOL toward a typology of code-switching",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W4244767861",
+        "title": "“Sometimes I'll start a sentence in Spanish Y TERMINO EN ESPAÑOL”: Toward a typology of code-switching",
+        "year": 2013,
+        "authors": [
+          "Shana Poplack"
+        ],
+        "venue": "Linguistics",
+        "doi": "https://doi.org/10.1515/ling-2013-0039",
+        "cited_by_count": 99
+      },
+      {
+        "id": "https://openalex.org/W4251217171",
+        "title": "Sometimes I'll start a sentence in Spanish y termino en español: toward a typology of code-switching",
+        "year": 2020,
+        "authors": [
+          "Shana Poplack"
+        ],
+        "venue": "Routledge eBooks",
+        "doi": "https://doi.org/10.4324/9781003060406-24",
+        "cited_by_count": 28
+      },
+      {
+        "id": "https://openalex.org/W2952228691",
+        "title": "Sometimes I’ll start a sentence in Spanish y termino en espanol: toward a typology of code-switching",
+        "year": 2003,
+        "authors": [],
+        "venue": "Routledge eBooks",
+        "doi": "https://doi.org/10.4324/9780203461341-24",
+        "cited_by_count": 5
+      }
+    ]
+  },
+  "muysken_2000": {
+    "query": "Bilingual Speech A Typology of Code-Mixing",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2029776911",
+        "title": "Pieter Muysken, Bilingual speech: a typology of code-mixing. Cambridge: Cambridge University Press, 2000. Pp. xvi+306.",
+        "year": 2003,
+        "authors": [
+          "Shana Poplack",
+          "James A. Walker"
+        ],
+        "venue": "Journal of Linguistics",
+        "doi": "https://doi.org/10.1017/s0022226703272297",
+        "cited_by_count": 72
+      },
+      {
+        "id": "https://openalex.org/W2091715339",
+        "title": "Bilingual speech, a typology of code-mixing. By Pieter Muysken. Cambridge, UK: Cambridge University Press, 2000. Pp. xvi, 306.",
+        "year": 2002,
+        "authors": [
+          "Carol Myers‐Scotton"
+        ],
+        "venue": "Language",
+        "doi": "https://doi.org/10.1353/lan.2002.0114",
+        "cited_by_count": 16
+      },
+      {
+        "id": "https://openalex.org/W2143302941",
+        "title": "Pieter Muysken , Bilingual speech: A typology of code-mixing. Cambridge: Cambridge University Press, 2000. Pp. xvi, 306. Hb $ 59.95.",
+        "year": 2002,
+        "authors": [
+          "Melissa G. Moyer"
+        ],
+        "venue": "Language in Society",
+        "doi": "https://doi.org/10.1017/s004740450224405x",
+        "cited_by_count": 21
+      }
+    ]
+  },
+  "stewart_eisenstein_2018": {
+    "query": "Making fetch happen The influence of social and linguistic context on nonstandard lexical growth and decline",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2786577295",
+        "title": "Making “fetch” happen: The influence of social and linguistic context on nonstandard word growth and decline",
+        "year": 2018,
+        "authors": [
+          "Ian Stewart",
+          "Jacob Eisenstein"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "doi": "https://doi.org/10.18653/v1/d18-1467",
+        "cited_by_count": 58
+      },
+      {
+        "id": "https://openalex.org/W3206313044",
+        "title": "Quantifying Cognitive Factors in Lexical Decline",
+        "year": 2021,
+        "authors": [
+          "David Francis",
+          "Ella Rabinovich",
+          "Farhan Samir",
+          "David R. Mortensen",
+          "Suzanne Stevenson"
+        ],
+        "venue": "Transactions of the Association for Computational Linguistics",
+        "doi": "https://doi.org/10.1162/tacl_a_00441",
+        "cited_by_count": 17
+      },
+      {
+        "id": "https://openalex.org/W3026401902",
+        "title": "Predicting the Growth of Morphological Families from Social and Linguistic Factors",
+        "year": 2020,
+        "authors": [
+          "Valentin Hofmann",
+          "Janet B. Pierrehumbert",
+          "Hinrich Schütze"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "doi": "https://doi.org/10.18653/v1/2020.acl-main.649",
+        "cited_by_count": 14
+      }
+    ]
+  },
+  "grieve_2018_lexical": {
+    "query": "Mapping lexical innovation on American social media",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2810140910",
+        "title": "Mapping Lexical Innovation on American Social Media",
+        "year": 2018,
+        "authors": [
+          "Jack Grieve",
+          "Andrea Nini",
+          "Diansheng Guo"
+        ],
+        "venue": "Journal of English Linguistics",
+        "doi": "https://doi.org/10.1177/0075424218793191",
+        "cited_by_count": 138
+      },
+      {
+        "id": "https://openalex.org/W1979839410",
+        "title": "Diffusion of Lexical Change in Social Media",
+        "year": 2014,
+        "authors": [
+          "Jacob Eisenstein",
+          "Brendan O'Connor",
+          "Noah A. Smith",
+          "Eric Poe Xing"
+        ],
+        "venue": "PLoS ONE",
+        "doi": "https://doi.org/10.1371/journal.pone.0113114",
+        "cited_by_count": 391
+      },
+      {
+        "id": "https://openalex.org/W2073443734",
+        "title": "Gender identity and lexical variation in social media",
+        "year": 2014,
+        "authors": [
+          "David Bamman",
+          "Jacob Eisenstein",
+          "Tyler Schnoebelen"
+        ],
+        "venue": "Journal of Sociolinguistics",
+        "doi": "https://doi.org/10.1111/josl.12080",
+        "cited_by_count": 629
+      }
+    ]
+  },
+  "pang_2026_yue_slang": {
+    "query": "Hong Kong Cantonese slang lexicon dated",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W1595923930",
+        "title": "The phonology of present—day Cantonese",
+        "year": 1986,
+        "authors": [
+          "Kwan-hin Cheung"
+        ],
+        "venue": "UCL Discovery (University College London)",
+        "doi": null,
+        "cited_by_count": 117
+      },
+      {
+        "id": "https://openalex.org/W4404784144",
+        "title": "When Cantonese NLP Meets Pre-training: Progress and Challenges",
+        "year": 2022,
+        "authors": [
+          "Rong Xiang",
+          "Hanzhuo Tan",
+          "Jing Li",
+          "Mingyu Wan",
+          "Kam‐Fai Wong"
+        ],
+        "venue": "Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing: Tutorial Abstracts",
+        "pages": "16–21",
+        "doi": "https://doi.org/10.18653/v1/2022.aacl-tutorials.3",
+        "cited_by_count": 8
+      },
+      {
+        "id": "https://openalex.org/W2602101886",
+        "title": "Social Variation of Vernacular Written Cantonese in Guangzhou (Canton City), China",
+        "year": 2008,
+        "authors": [
+          "Jing Yan"
+        ],
+        "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+        "doi": null,
+        "cited_by_count": 0
+      }
+    ]
+  },
+  "leung_2001_cantonese": {
+    "query": "The use of English in Hong Kong Cantonese classifiers",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2952234295",
+        "title": "Classifier use in Heritage and Hong Kong Cantonese",
+        "year": 2019,
+        "authors": [
+          "Naomi Nagy",
+          "Samuel Lo"
+        ],
+        "venue": "Asia-Pacific Language Variation",
+        "doi": "https://doi.org/10.1075/aplv.17001.nag",
+        "cited_by_count": 15
+      },
+      {
+        "id": "https://openalex.org/W4232706669",
+        "title": "The status of Cantonese in the education policy of Hong Kong",
+        "year": 2012,
+        "authors": [
+          "Kwai Sang 李貴生 Lee",
+          "Wai Leung"
+        ],
+        "venue": "Multilingual Education",
+        "doi": "https://doi.org/10.1186/2191-5059-2-2",
+        "cited_by_count": 78
+      },
+      {
+        "id": "https://openalex.org/W4280637840",
+        "title": "Constructional Borrowing From English in Hong Kong Cantonese",
+        "year": 2022,
+        "authors": [
+          "Brian Hok-Shing Chan"
+        ],
+        "venue": "Frontiers in Communication",
+        "doi": "https://doi.org/10.3389/fcomm.2022.796372",
+        "cited_by_count": 16
+      }
+    ]
+  },
+  "reynolds_chan_matrix": {
+    "query": "Matrix Language Frame Cantonese English verb aspect",
+    "status": "ok",
+    "hits": [
+      {
+        "id": "https://openalex.org/W2327988082",
+        "title": "Code-Mixing and Mixed Verbs in Cantonese-English Bilingual Children: Input and Innovation",
+        "year": 2016,
+        "authors": [
+          "Virginia Yip",
+          "Stephen Matthews"
+        ],
+        "venue": "Languages",
+        "doi": "https://doi.org/10.3390/languages1010004",
+        "cited_by_count": 24
+      },
+      {
+        "id": "https://openalex.org/W4280637840",
+        "title": "Constructional Borrowing From English in Hong Kong Cantonese",
+        "year": 2022,
+        "authors": [
+          "Brian Hok-Shing Chan"
+        ],
+        "venue": "Frontiers in Communication",
+        "doi": "https://doi.org/10.3389/fcomm.2022.796372",
+        "cited_by_count": 16
+      },
+      {
+        "id": "https://openalex.org/W3192457526",
+        "title": "Aspects of the Syntax, Production and Pragmatics of code-switching - with special reference to Cantonese-English",
+        "year": 1999,
+        "authors": [
+          "Brian Hok-Shing Chan"
+        ],
+        "venue": "UCL Discovery (University College London)",
+        "doi": null,
+        "cited_by_count": 20
+      }
+    ]
+  },
+  "xiang_2022_aacl": {
+    "query": "When Cantonese NLP Meets Pre-training: Progress and Challenges",
+    "status": "ok",
+    "verified_pages": "16–21",
+    "verified_source": "https://aclanthology.org/2022.aacl-tutorials.3/",
+    "hits": [
+      {
+        "id": "https://openalex.org/W4404784144",
+        "title": "When Cantonese NLP Meets Pre-training: Progress and Challenges",
+        "year": 2022,
+        "authors": [
+          "Rong Xiang",
+          "Hanzhuo Tan",
+          "Jing Li",
+          "Mingyu Wan",
+          "Kam‐Fai Wong"
+        ],
+        "venue": "Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing: Tutorial Abstracts",
+        "pages": "16–21",
+        "doi": "https://doi.org/10.18653/v1/2022.aacl-tutorials.3"
+      }
+    ]
+  },
+  "zhang_2025_classifiers": {
+    "query": "Comparing and Understanding Chinese Classifier Prediction in Language Models",
+    "status": "ok",
+    "verified_pages": "317–329",
+    "verified_source": "https://api.crossref.org/works/10.18653/v1/2025.blackboxnlp-1.20",
+    "hits": [
+      {
+        "title": "From BERT to LLMs: Comparing and Understanding Chinese Classifier Prediction in Language Models",
+        "year": 2025,
+        "authors": [
+          "Ziqi Zhang",
+          "Jianfei Ma",
+          "Emmanuele Chersoni",
+          "You Jieshun",
+          "Zhaoxin Feng"
+        ],
+        "venue": "Proceedings of the 8th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP",
+        "pages": "317–329",
+        "doi": "https://doi.org/10.18653/v1/2025.blackboxnlp-1.20"
+      }
+    ]
+  }
+}

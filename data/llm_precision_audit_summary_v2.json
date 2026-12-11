@@ -1,0 +1,1228 @@
+{
+  "note": "Text-free aggregate summary of strictly blind multi-family automated LLM adjudication (distinct from human annotation).",
+  "total_items": 350,
+  "positive_items": 294,
+  "rejected_items": 56,
+  "judges": [
+    {
+      "slug": "hy4flash",
+      "model_id": "opencode-go/hy4-flash",
+      "display": "Tencent Hy4 Flash"
+    },
+    {
+      "slug": "dsflash",
+      "model_id": "opencode-go/deepseek-v4.1-flash",
+      "display": "DeepSeek v4.1 Flash"
+    },
+    {
+      "slug": "haiku55",
+      "model_id": "opencode-go/claude-haiku-5-5",
+      "display": "Claude Haiku 5.5"
+    }
+  ],
+  "positive_overall": {
+    "n": 294,
+    "per_judge": {
+      "hy4flash": {
+        "display": "Tencent Hy4 Flash",
+        "n": 294,
+        "valid_cs_k": 290,
+        "valid_cs_pct": 0.9863945578231292,
+        "valid_cs_ci": [
+          0.9655456803037739,
+          0.9946967289713469
+        ],
+        "valid_slot_k": 286,
+        "valid_slot_pct": 0.9727891156462585,
+        "valid_slot_ci": [
+          0.9472338244742671,
+          0.9861486572686824
+        ],
+        "exact_frame_k": 277,
+        "exact_frame_pct": 0.9421768707482994,
+        "exact_frame_ci": [
+          0.9093595367662666,
+          0.9635881080292978
+        ]
+      },
+      "dsflash": {
+        "display": "DeepSeek v4.1 Flash",
+        "n": 294,
+        "valid_cs_k": 291,
+        "valid_cs_pct": 0.9897959183673469,
+        "valid_cs_ci": [
+          0.9704336518909941,
+          0.9965237392671696
+        ],
+        "valid_slot_k": 287,
+        "valid_slot_pct": 0.9761904761904762,
+        "valid_slot_ci": [
+          0.9516776501240231,
+          0.9884198135019694
+        ],
+        "exact_frame_k": 279,
+        "exact_frame_pct": 0.9489795918367347,
+        "exact_frame_ci": [
+          0.9175372237168697,
+          0.9688403848447804
+        ]
+      },
+      "haiku55": {
+        "display": "Claude Haiku 5.5",
+        "n": 294,
+        "valid_cs_k": 293,
+        "valid_cs_pct": 0.9965986394557823,
+        "valid_cs_ci": [
+          0.9809880311241003,
+          0.9993993238001492
+        ],
+        "valid_slot_k": 285,
+        "valid_slot_pct": 0.9693877551020408,
+        "valid_slot_ci": [
+          0.9428547148037957,
+          0.983812785056111
+        ],
+        "exact_frame_k": 274,
+        "exact_frame_pct": 0.9319727891156463,
+        "exact_frame_ci": [
+          0.897268096095105,
+          0.9555346030513311
+        ]
+      }
+    },
+    "majority_valid_cs": {
+      "k": 292,
+      "pct": 0.9931972789115646,
+      "ci": [
+        0.9755399111850729,
+        0.9981324618561336
+      ]
+    },
+    "unanimous_valid_cs": {
+      "k": 289,
+      "pct": 0.9829931972789115,
+      "ci": [
+        0.9608130375098026,
+        0.9927143898822753
+      ]
+    },
+    "majority_valid_slot": {
+      "k": 288,
+      "pct": 0.9795918367346939,
+      "ci": [
+        0.9561984440366177,
+        0.9906140014724175
+      ]
+    },
+    "majority_exact_frame": {
+      "k": 279,
+      "pct": 0.9489795918367347,
+      "ci": [
+        0.9175372237168697,
+        0.9688403848447804
+      ]
+    }
+  },
+  "positive_by_source": {
+    "Alvanlii_ASR": {
+      "n": 147,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 147,
+          "valid_cs_k": 144,
+          "valid_cs_pct": 0.9795918367346939,
+          "valid_cs_ci": [
+            0.9417207872552534,
+            0.9930354866654815
+          ],
+          "valid_slot_k": 141,
+          "valid_slot_pct": 0.9591836734693877,
+          "valid_slot_ci": [
+            0.9138179726364308,
+            0.9811614385642726
+          ],
+          "exact_frame_k": 138,
+          "exact_frame_pct": 0.9387755102040817,
+          "exact_frame_ci": [
+            0.8877440502646412,
+            0.9674584982160312
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 147,
+          "valid_cs_k": 144,
+          "valid_cs_pct": 0.9795918367346939,
+          "valid_cs_ci": [
+            0.9417207872552534,
+            0.9930354866654815
+          ],
+          "valid_slot_k": 142,
+          "valid_slot_pct": 0.9659863945578231,
+          "valid_slot_ci": [
+            0.9228527902356297,
+            0.9853855752050843
+          ],
+          "exact_frame_k": 140,
+          "exact_frame_pct": 0.9523809523809523,
+          "exact_frame_ci": [
+            0.9049758743865579,
+            0.9767445825741352
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 147,
+          "valid_cs_k": 146,
+          "valid_cs_pct": 0.9931972789115646,
+          "valid_cs_ci": [
+            0.9624760407524295,
+            0.9987981416483263
+          ],
+          "valid_slot_k": 143,
+          "valid_slot_pct": 0.9727891156462585,
+          "valid_slot_ci": [
+            0.9321288771127689,
+            0.9893684425679554
+          ],
+          "exact_frame_k": 140,
+          "exact_frame_pct": 0.9523809523809523,
+          "exact_frame_ci": [
+            0.9049758743865579,
+            0.9767445825741352
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 145,
+        "pct": 0.9863945578231292,
+        "ci": [
+          0.9517542954389518,
+          0.9962609327217934
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 143,
+        "pct": 0.9727891156462585,
+        "ci": [
+          0.9321288771127689,
+          0.9893684425679554
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 142,
+        "pct": 0.9659863945578231,
+        "ci": [
+          0.9228527902356297,
+          0.9853855752050843
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 139,
+        "pct": 0.9455782312925171,
+        "ci": [
+          0.8962927611287353,
+          0.9721687415919477
+        ]
+      }
+    },
+    "LIHKG_forum": {
+      "n": 147,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 147,
+          "valid_cs_k": 146,
+          "valid_cs_pct": 0.9931972789115646,
+          "valid_cs_ci": [
+            0.9624760407524295,
+            0.9987981416483263
+          ],
+          "valid_slot_k": 145,
+          "valid_slot_pct": 0.9863945578231292,
+          "valid_slot_ci": [
+            0.9517542954389518,
+            0.9962609327217934
+          ],
+          "exact_frame_k": 139,
+          "exact_frame_pct": 0.9455782312925171,
+          "exact_frame_ci": [
+            0.8962927611287353,
+            0.9721687415919477
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 147,
+          "valid_cs_k": 147,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.9745331366407661,
+            1.0
+          ],
+          "valid_slot_k": 145,
+          "valid_slot_pct": 0.9863945578231292,
+          "valid_slot_ci": [
+            0.9517542954389518,
+            0.9962609327217934
+          ],
+          "exact_frame_k": 139,
+          "exact_frame_pct": 0.9455782312925171,
+          "exact_frame_ci": [
+            0.8962927611287353,
+            0.9721687415919477
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 147,
+          "valid_cs_k": 147,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.9745331366407661,
+            1.0
+          ],
+          "valid_slot_k": 142,
+          "valid_slot_pct": 0.9659863945578231,
+          "valid_slot_ci": [
+            0.9228527902356297,
+            0.9853855752050843
+          ],
+          "exact_frame_k": 134,
+          "exact_frame_pct": 0.9115646258503401,
+          "exact_frame_ci": [
+            0.8545768418578342,
+            0.9475898896627964
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 147,
+        "pct": 1.0,
+        "ci": [
+          0.9745331366407661,
+          1.0
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 146,
+        "pct": 0.9931972789115646,
+        "ci": [
+          0.9624760407524295,
+          0.9987981416483263
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 146,
+        "pct": 0.9931972789115646,
+        "ci": [
+          0.9624760407524295,
+          0.9987981416483263
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 140,
+        "pct": 0.9523809523809523,
+        "ci": [
+          0.9049758743865579,
+          0.9767445825741352
+        ]
+      }
+    }
+  },
+  "positive_by_slot": {
+    "classifier_noun": {
+      "n": 42,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 40,
+          "valid_slot_pct": 0.9523809523809523,
+          "valid_slot_ci": [
+            0.8421014760304114,
+            0.9868424750910944
+          ],
+          "exact_frame_k": 40,
+          "exact_frame_pct": 0.9523809523809523,
+          "exact_frame_ci": [
+            0.8421014760304114,
+            0.9868424750910944
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 41,
+          "exact_frame_pct": 0.9761904761904762,
+          "exact_frame_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 41,
+          "exact_frame_pct": 0.9761904761904762,
+          "exact_frame_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 40,
+        "pct": 0.9523809523809523,
+        "ci": [
+          0.8421014760304114,
+          0.9868424750910944
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 40,
+        "pct": 0.9523809523809523,
+        "ci": [
+          0.8421014760304114,
+          0.9868424750910944
+        ]
+      }
+    },
+    "degree_adjective": {
+      "n": 42,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 42,
+          "exact_frame_pct": 1.0,
+          "exact_frame_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 41,
+          "exact_frame_pct": 0.9761904761904762,
+          "exact_frame_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 42,
+          "exact_frame_pct": 1.0,
+          "exact_frame_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      }
+    },
+    "discourse_tag": {
+      "n": 42,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 41,
+          "exact_frame_pct": 0.9761904761904762,
+          "exact_frame_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 41,
+          "exact_frame_pct": 0.9761904761904762,
+          "exact_frame_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 38,
+          "valid_slot_pct": 0.9047619047619048,
+          "valid_slot_ci": [
+            0.7793489419142897,
+            0.9623377511944261
+          ],
+          "exact_frame_k": 38,
+          "exact_frame_pct": 0.9047619047619048,
+          "exact_frame_ci": [
+            0.7793489419142897,
+            0.9623377511944261
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      }
+    },
+    "light_verb": {
+      "n": 42,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 42,
+          "exact_frame_pct": 1.0,
+          "exact_frame_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 42,
+          "exact_frame_pct": 1.0,
+          "exact_frame_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 40,
+          "exact_frame_pct": 0.9523809523809523,
+          "exact_frame_ci": [
+            0.8421014760304114,
+            0.9868424750910944
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      }
+    },
+    "verb_aspect": {
+      "n": 42,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 41,
+          "exact_frame_pct": 0.9761904761904762,
+          "exact_frame_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 42,
+          "exact_frame_pct": 1.0,
+          "exact_frame_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 42,
+          "exact_frame_pct": 1.0,
+          "exact_frame_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      }
+    },
+    "verb_delimitative": {
+      "n": 42,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 37,
+          "exact_frame_pct": 0.8809523809523809,
+          "exact_frame_ci": [
+            0.7499960973799032,
+            0.9480619667224176
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 41,
+          "valid_slot_pct": 0.9761904761904762,
+          "valid_slot_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "exact_frame_k": 38,
+          "exact_frame_pct": 0.9047619047619048,
+          "exact_frame_ci": [
+            0.7793489419142897,
+            0.9623377511944261
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 42,
+          "valid_cs_k": 42,
+          "valid_cs_pct": 1.0,
+          "valid_cs_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "valid_slot_k": 42,
+          "valid_slot_pct": 1.0,
+          "valid_slot_ci": [
+            0.916201209134296,
+            0.9999999999999999
+          ],
+          "exact_frame_k": 38,
+          "exact_frame_pct": 0.9047619047619048,
+          "exact_frame_ci": [
+            0.7793489419142897,
+            0.9623377511944261
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 42,
+        "pct": 1.0,
+        "ci": [
+          0.916201209134296,
+          0.9999999999999999
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 38,
+        "pct": 0.9047619047619048,
+        "ci": [
+          0.7793489419142897,
+          0.9623377511944261
+        ]
+      }
+    },
+    "verb_object": {
+      "n": 42,
+      "per_judge": {
+        "hy4flash": {
+          "display": "Tencent Hy4 Flash",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 39,
+          "valid_slot_pct": 0.9285714285714286,
+          "valid_slot_ci": [
+            0.8099057319884169,
+            0.9754095901266941
+          ],
+          "exact_frame_k": 34,
+          "exact_frame_pct": 0.8095238095238095,
+          "exact_frame_ci": [
+            0.6669922598996131,
+            0.9001799171835226
+          ]
+        },
+        "dsflash": {
+          "display": "DeepSeek v4.1 Flash",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 39,
+          "valid_slot_pct": 0.9285714285714286,
+          "valid_slot_ci": [
+            0.8099057319884169,
+            0.9754095901266941
+          ],
+          "exact_frame_k": 34,
+          "exact_frame_pct": 0.8095238095238095,
+          "exact_frame_ci": [
+            0.6669922598996131,
+            0.9001799171835226
+          ]
+        },
+        "haiku55": {
+          "display": "Claude Haiku 5.5",
+          "n": 42,
+          "valid_cs_k": 41,
+          "valid_cs_pct": 0.9761904761904762,
+          "valid_cs_ci": [
+            0.8767879842623334,
+            0.9957845958655673
+          ],
+          "valid_slot_k": 38,
+          "valid_slot_pct": 0.9047619047619048,
+          "valid_slot_ci": [
+            0.7793489419142897,
+            0.9623377511944261
+          ],
+          "exact_frame_k": 33,
+          "exact_frame_pct": 0.7857142857142857,
+          "exact_frame_ci": [
+            0.640601546836771,
+            0.8829420012399696
+          ]
+        }
+      },
+      "majority_valid_cs": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "unanimous_valid_cs": {
+        "k": 41,
+        "pct": 0.9761904761904762,
+        "ci": [
+          0.8767879842623334,
+          0.9957845958655673
+        ]
+      },
+      "majority_valid_slot": {
+        "k": 39,
+        "pct": 0.9285714285714286,
+        "ci": [
+          0.8099057319884169,
+          0.9754095901266941
+        ]
+      },
+      "majority_exact_frame": {
+        "k": 34,
+        "pct": 0.8095238095238095,
+        "ci": [
+          0.6669922598996131,
+          0.9001799171835226
+        ]
+      }
+    }
+  },
+  "sensitivities": {
+    "hit_weighted_14cell_total_hits": 146869,
+    "hit_weighted_14cell_majority_valid_pct": 0.9814408629134679,
+    "excl_pa001_n": 293,
+    "excl_pa001_majority_valid_cs": {
+      "k": 291,
+      "pct": 0.9931740614334471,
+      "ci": [
+        0.9754575993005993,
+        0.9981260811871363
+      ]
+    },
+    "excl_pa001_majority_exact_frame": {
+      "k": 278,
+      "pct": 0.9488054607508533,
+      "ci": [
+        0.9172616352003818,
+        0.9687332020600835
+      ]
+    },
+    "duplicate_token_snippet_groups": [
+      [
+        "PA-014",
+        "PA-202"
+      ]
+    ],
+    "verb_object_exact_misses": {
+      "classifier_noun": 4,
+      "other_valid_cs": 2,
+      "none": 1,
+      "light_verb": 1
+    }
+  },
+  "agreement": {
+    "all_350": {
+      "n": 350,
+      "pairwise": {
+        "hy4flash_vs_dsflash": {
+          "raw_agree": 0.9857142857142858,
+          "cohens_kappa": 0.8642358417377819
+        },
+        "hy4flash_vs_haiku55": {
+          "raw_agree": 0.9742857142857143,
+          "cohens_kappa": 0.7432762836185823
+        },
+        "dsflash_vs_haiku55": {
+          "raw_agree": 0.9828571428571429,
+          "cohens_kappa": 0.8243265852434332
+        }
+      },
+      "mean_pairwise_raw_agree": 0.980952380952381,
+      "fleiss_kappa": 0.8113682092555329
+    },
+    "positive_294": {
+      "n": 294,
+      "pairwise": {
+        "hy4flash_vs_dsflash": {
+          "raw_agree": 0.9897959183673469,
+          "cohens_kappa": 0.5663716814159291
+        },
+        "hy4flash_vs_haiku55": {
+          "raw_agree": 0.9897959183673469,
+          "cohens_kappa": 0.3967168262653924
+        },
+        "dsflash_vs_haiku55": {
+          "raw_agree": 0.9931972789115646,
+          "cohens_kappa": 0.49743589743589733
+        }
+      },
+      "mean_pairwise_raw_agree": 0.9909297052154195,
+      "fleiss_kappa": 0.4954233409610978
+    },
+    "rejected_56": {
+      "n": 56,
+      "pairwise": {
+        "hy4flash_vs_dsflash": {
+          "raw_agree": 0.9642857142857143,
+          "cohens_kappa": 0.9125000000000001
+        },
+        "hy4flash_vs_haiku55": {
+          "raw_agree": 0.8928571428571429,
+          "cohens_kappa": 0.7375000000000002
+        },
+        "dsflash_vs_haiku55": {
+          "raw_agree": 0.9285714285714286,
+          "cohens_kappa": 0.8250000000000001
+        }
+      },
+      "mean_pairwise_raw_agree": 0.9285714285714285,
+      "fleiss_kappa": 0.8250000000000001
+    }
+  },
+  "rejected_breakdown": {
+    "in_vocab_unresolved": {
+      "n": 28,
+      "majority_valid_other_or_slot_k": 28,
+      "majority_valid_other_or_slot_pct": 1.0,
+      "majority_valid_other_or_slot_ci": [
+        0.8793566952341543,
+        0.9999999999999998
+      ],
+      "majority_missed_7frame_k": 7,
+      "majority_missed_7frame_pct": 0.25,
+      "majority_missed_7frame_ci": [
+        0.12676494919293313,
+        0.4335567031899896
+      ],
+      "majority_invalid_k": 0
+    },
+    "out_of_vocab_adjacent_han": {
+      "n": 28,
+      "majority_valid_other_or_slot_k": 12,
+      "majority_valid_other_or_slot_pct": 0.42857142857142855,
+      "majority_valid_other_or_slot_ci": [
+        0.26508547124123694,
+        0.6092921437253123
+      ],
+      "majority_missed_7frame_k": 5,
+      "majority_missed_7frame_pct": 0.17857142857142858,
+      "majority_missed_7frame_ci": [
+        0.07878501945604277,
+        0.35591424789342946
+      ],
+      "majority_invalid_k": 16
+    }
+  },
+  "reason_counts_positive": {
+    "hy4flash": {
+      "valid_frame_match": 286,
+      "valid_other_cs": 4,
+      "proper_noun_or_brand": 3,
+      "asr_artifact": 1
+    },
+    "dsflash": {
+      "valid_frame_match": 287,
+      "valid_other_cs": 4,
+      "proper_noun_or_brand": 1,
+      "asr_artifact": 1,
+      "literal_english_quote": 1
+    },
+    "haiku55": {
+      "valid_frame_match": 285,
+      "valid_other_cs": 8,
+      "proper_noun_or_brand": 1
+    }
+  },
+  "reason_counts_rejected": {
+    "hy4flash": {
+      "valid_other_cs": 30,
+      "proper_noun_or_brand": 12,
+      "valid_frame_match": 10,
+      "literal_english_quote": 2,
+      "wrong_grammatical_boundary": 1,
+      "truncated_or_ambiguous": 1
+    },
+    "dsflash": {
+      "valid_other_cs": 26,
+      "proper_noun_or_brand": 12,
+      "valid_frame_match": 14,
+      "literal_english_quote": 2,
+      "non_cantonese": 1,
+      "asr_artifact": 1
+    },
+    "haiku55": {
+      "valid_other_cs": 28,
+      "truncated_or_ambiguous": 3,
+      "valid_frame_match": 12,
+      "proper_noun_or_brand": 11,
+      "literal_english_quote": 2
+    }
+  }
+}
